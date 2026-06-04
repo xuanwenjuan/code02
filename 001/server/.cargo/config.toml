@@ -1,0 +1,2 @@
+[env]
+PROC_MACRO2_NO_ARTIFACTS = "1"

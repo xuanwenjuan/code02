@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分布式帧同步战斗回放系统</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>分布式帧同步战斗回放系统</h1>
+      <p class="subtitle">类游戏对战核心 - 2fps 帧同步</p>
+    </header>
+
+    <div class="main-content">
+      <div class="canvas-section">
+        <div class="canvas-wrapper">
+          <canvas id="gameCanvas" width="800" height="400"></canvas>
+        </div>
+
+        <div class="progress-section">
+          <div class="frame-info">
+            <span id="frameInfo">帧: 0 / 0</span>
+            <span id="speedInfo">速度: 1x</span>
+            <span id="statusInfo">状态: 等待加载</span>
+          </div>
+          <input type="range" id="frameSlider" min="1" max="1" value="1" disabled>
+        </div>
+
+        <div class="control-buttons">
+          <div class="playback-controls">
+            <button id="prevFrameBtn" title="上一帧 (←)">⏮</button>
+            <button id="playBtn" title="播放 (空格)">▶</button>
+            <button id="pauseBtn" title="暂停 (空格)" disabled>⏸</button>
+            <button id="stopBtn" title="停止" disabled>⏹</button>
+            <button id="nextFrameBtn" title="下一帧 (→)">⏭</button>
+          </div>
+
+          <div class="speed-controls">
+            <span class="label">倍速:</span>
+            <button id="speed05Btn" title="0.5倍速 (1)">0.5x</button>
+            <button id="speed1Btn" title="1倍速 (2)">1x</button>
+            <button id="speed2Btn" title="2倍速 (3)">2x</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <div class="panel">
+          <h2>房间管理</h2>
+          <div class="input-group">
+            <label>房间名称:</label>
+            <input type="text" id="roomNameInput" placeholder="输入房间名称" value="测试房间">
+            <button id="createRoomBtn">创建房间</button>
+          </div>
+
+          <div class="input-group">
+            <label>选择房间:</label>
+            <select id="roomList">
+              <option value="">暂无房间，请先创建</option>
+            </select>
+            <button id="loadRoomBtn">加载房间回放</button>
+          </div>
+
+          <div class="input-group">
+            <label>模拟时长 (秒):</label>
+            <input type="number" id="simulateDurationInput" value="10" min="5" max="60">
+            <button id="simulateBtn">模拟战斗</button>
+          </div>
+
+          <div class="input-group">
+            <label>回放名称:</label>
+            <input type="text" id="replayNameInput" placeholder="输入回放名称">
+            <button id="saveReplayBtn">保存回放</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>回放记录</h2>
+          <div class="input-group">
+            <label>选择回放:</label>
+            <select id="recordList">
+              <option value="">暂无回放记录</option>
+            </select>
+            <button id="loadRecordBtn">加载回放</button>
+          </div>
+        </div>
+
+        <div class="panel help-panel">
+          <h2>操作说明</h2>
+          <ul class="help-list">
+            <li><kbd>空格</kbd> 播放/暂停</li>
+            <li><kbd>←</kbd> 上一帧</li>
+            <li><kbd>→</kbd> 下一帧</li>
+            <li><kbd>1</kbd> 0.5倍速</li>
+            <li><kbd>2</kbd> 1倍速</li>
+            <li><kbd>3</kbd> 2倍速</li>
+          </ul>
+          <div class="legend">
+            <h3>动作说明</h3>
+            <div class="legend-item">
+              <span class="color-box" style="background: #ef5350;"></span>
+              <span>攻击 - 造成伤害</span>
+            </div>
+            <div class="legend-item">
+              <span class="color-box" style="background: #4fc3f7;"></span>
+              <span>防御 - 减少70%伤害</span>
+            </div>
+            <div class="legend-item">
+              <span class="color-box" style="background: #ab47bc;"></span>
+              <span>技能 - 双倍伤害</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>帧率: 2fps | 帧间隔: 500ms | 基于 Node.js + Redis + Canvas</p>
+    </footer>
+  </div>
+
+  <script src="canvasRenderer.js"></script>
+  <script src="replayPlayer.js"></script>
+  <script src="controlPanel.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

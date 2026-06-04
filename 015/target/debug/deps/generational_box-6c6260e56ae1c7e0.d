@@ -1,0 +1,10 @@
+D:\AA_code\solo2\015\target\debug\deps\generational_box-6c6260e56ae1c7e0.d: C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\lib.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\error.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\references.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\sync.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\unsync.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\../README.md
+
+D:\AA_code\solo2\015\target\debug\deps\libgenerational_box-6c6260e56ae1c7e0.rmeta: C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\lib.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\error.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\references.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\sync.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\unsync.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\../README.md
+
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\lib.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\error.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\references.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\sync.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\unsync.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\generational-box-0.5.6\src\../README.md:

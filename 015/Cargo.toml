@@ -1,0 +1,31 @@
+[package]
+name = "secure-mail-client"
+version = "0.1.0"
+edition = "2021"
+description = "Cross-platform encrypted email client with Dioxus + SQLite + OpenPGP"
+
+[dependencies]
+dioxus = { version = "0.5", features = ["desktop"] }
+rusqlite = { version = "0.31", features = ["bundled", "chrono"] }
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rsa = { version = "0.9", features = ["sha2"] }
+pkcs1 = { version = "0.7", features = ["alloc"] }
+rand = "0.8"
+sha2 = "0.10"
+aes-gcm = "0.10"
+base64 = "0.21"
+hex = "0.4"
+tokio = { version = "1.0", features = ["full"] }
+anyhow = "1.0"
+thiserror = "1.0"
+log = "0.4"
+env_logger = "0.10"
+once_cell = "1.19"
+futures = "0.3"
+bytes = "1.5"
+regex = "1.10"
+dirs = "5.0"
+uuid = { version = "1.6", features = ["v4", "serde"] }
+zeroize = { version = "1.8", features = ["derive"] }

@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 16px 32px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.app-header h1 {
+  color: white;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.app-header .subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.app-content {
+  padding: 24px;
+}
+
+.control-panel {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.chart-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f1f1f;
+  margin-bottom: 16px;
+  padding-left: 12px;
+  border-left: 4px solid #667eea;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 400px;
+}
+
+.status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.status-indicator.success {
+  background: #f6ffed;
+  color: #52c41a;
+  border: 1px solid #b7eb8f;
+}
+
+.status-indicator.warning {
+  background: #fffbe6;
+  color: #faad14;
+  border: 1px solid #ffe58f;
+}
+
+.status-indicator.error {
+  background: #fff2f0;
+  color: #ff4d4f;
+  border: 1px solid #ffccc7;
+}
+
+.anomaly-marker {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.root-cause-card {
+  background: linear-gradient(135deg, #fff5f5 0%, #fff 100%);
+  border-left: 4px solid #ff4d4f;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.root-cause-card.rank-1 {
+  border-left-color: #ff4d4f;
+  background: linear-gradient(135deg, #fff1f0 0%, #fff 100%);
+}
+
+.root-cause-card.rank-2 {
+  border-left-color: #fa8c16;
+  background: linear-gradient(135deg, #fff7e6 0%, #fff 100%);
+}
+
+.root-cause-card.rank-3 {
+  border-left-color: #faad14;
+  background: linear-gradient(135deg, #fffbe6 0%, #fff 100%);
+}
+
+.dimension-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f1f1f;
+  margin-bottom: 8px;
+}
+
+.difference-score {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ff4d4f;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #595959;
+}
+
+.pattern-comparison {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.pattern-card {
+  flex: 1;
+  min-width: 200px;
+  background: #fafafa;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.3s;
+}
+
+.pattern-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.pattern-card.selected {
+  border-color: #667eea;
+  background: #f0f5ff;
+}
+
+.similarity-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.similarity-high {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.similarity-medium {
+  background: #fffbe6;
+  color: #faad14;
+}
+
+.similarity-low {
+  background: #fff2f0;
+  color: #ff4d4f;
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.info-card {
+  background: #f0f5ff;
+  border: 1px solid #adc6ff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.info-card h4 {
+  color: #2f54eb;
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  color: #595959;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 4px 0;
+}
+
+.matrix-profile-info {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.metric-item {
+  text-align: center;
+}
+
+.metric-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.metric-label {
+  font-size: 13px;
+  color: #8c8c8c;
+  margin-top: 4px;
+}

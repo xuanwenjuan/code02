@@ -1,0 +1,11 @@
+D:\AA_code\solo2\015\target\debug\deps\const_oid-4c00d055069e7923.d: C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\lib.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\checked.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\arcs.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\encoder.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\error.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\parser.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\../README.md
+
+D:\AA_code\solo2\015\target\debug\deps\libconst_oid-4c00d055069e7923.rmeta: C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\lib.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\checked.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\arcs.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\encoder.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\error.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\parser.rs C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\../README.md
+
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\lib.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\checked.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\arcs.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\encoder.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\error.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\parser.rs:
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\../README.md:

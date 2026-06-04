@@ -1,0 +1,14 @@
+{
+  "name": "shader-collab-system",
+  "version": "1.0.0",
+  "description": "Collaborative WebGL Shader Preview and Version Management System",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

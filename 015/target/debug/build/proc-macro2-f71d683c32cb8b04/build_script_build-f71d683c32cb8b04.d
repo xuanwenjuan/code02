@@ -1,0 +1,5 @@
+D:\AA_code\solo2\015\target\debug\build\proc-macro2-f71d683c32cb8b04\build_script_build-f71d683c32cb8b04.d: C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\proc-macro2-1.0.106\build.rs
+
+D:\AA_code\solo2\015\target\debug\build\proc-macro2-f71d683c32cb8b04\build_script_build-f71d683c32cb8b04.exe: C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\proc-macro2-1.0.106\build.rs
+
+C:\Users\xiaok\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\proc-macro2-1.0.106\build.rs:

@@ -1,0 +1,17 @@
+{
+  "name": "binary-rpc-fuzzer",
+  "version": "1.0.0",
+  "description": "Binary RPC protocol fuzzing and traffic replay system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "client": "cd frontend && npm start"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "sql.js": "^1.10.3",
+    "cors": "^2.8.5"
+  }
+}

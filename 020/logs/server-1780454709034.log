@@ -1,0 +1,10 @@
+{"timestamp":"2026-06-03T02:45:09.068Z","level":"info","message":"New database created","data":null}
+{"timestamp":"2026-06-03T02:45:09.089Z","level":"info","message":"Database initialized","data":null}
+{"timestamp":"2026-06-03T02:45:09.159Z","level":"info","message":"Database ready","data":null}
+{"timestamp":"2026-06-03T02:45:09.161Z","level":"info","message":"WebSocket server listening on port 3002","data":null}
+{"timestamp":"2026-06-03T02:45:09.162Z","level":"info","message":"System ready","data":null}
+{"timestamp":"2026-06-03T02:45:09.163Z","level":"info","message":"RPC server listening on port 9000","data":null}
+{"timestamp":"2026-06-03T02:45:09.164Z","level":"info","message":"HTTP API server listening on port 3001","data":null}
+{"timestamp":"2026-06-03T02:45:19.212Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50520"}}
+{"timestamp":"2026-06-03T02:45:19.215Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:50520","hex":"0200000001007b7d","command":"QUERY_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T02:45:19.220Z","level":"error","message":"Failed to insert request","data":{"error":"NOT NULL constraint failed: requests.hex_data"}}

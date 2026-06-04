@@ -1,0 +1,14 @@
+{
+  "identifier": "default",
+  "description": "默认权限 - 允许所有核心功能",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    "dialog:allow-open",
+    "dialog:allow-save",
+    "fs:default",
+    "fs:allow-read",
+    "fs:allow-write"
+  ]
+}

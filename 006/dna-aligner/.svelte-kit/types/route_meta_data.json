@@ -1,0 +1,24 @@
+{
+	"/": [
+		"src/routes/+layout.ts",
+		"src/routes/+layout.ts"
+	],
+	"/align": [
+		"src/routes/+layout.ts"
+	],
+	"/heatmap": [
+		"src/routes/+layout.ts"
+	],
+	"/history": [
+		"src/routes/+layout.ts"
+	],
+	"/mutations": [
+		"src/routes/+layout.ts"
+	],
+	"/primer": [
+		"src/routes/+layout.ts"
+	],
+	"/timeline": [
+		"src/routes/+layout.ts"
+	]
+}

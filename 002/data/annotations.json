@@ -1,0 +1,5977 @@
+[
+  {
+    "id": "b4d274f7-bb83-4563-b50d-28ec28255e15",
+    "type": "arrow",
+    "position": {
+      "x": 461,
+      "y": 465,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 666,
+      "y": 127,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304544981
+  },
+  {
+    "id": "ad7e9e49-23a5-4416-806a-5a95c9f4ac09",
+    "type": "rect",
+    "position": {
+      "x": 611,
+      "y": 139,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 705,
+      "y": 310,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304544985
+  },
+  {
+    "id": "be7f1f6a-7671-419d-a53a-e77472c36995",
+    "type": "text",
+    "position": {
+      "x": 415,
+      "y": 120,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304544989
+  },
+  {
+    "id": "f7ef7615-819e-4b10-bc65-8af777638fd8",
+    "type": "arrow",
+    "position": {
+      "x": 496,
+      "y": 347,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 158,
+      "y": 474,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304544992
+  },
+  {
+    "id": "84f3d55d-4d16-4950-940a-85a9edaeda6b",
+    "type": "rect",
+    "position": {
+      "x": 280,
+      "y": 265,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 660,
+      "y": 278,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304544993
+  },
+  {
+    "id": "b2fe24fa-a05c-41c2-81f8-e027273daaef",
+    "type": "arrow",
+    "position": {
+      "x": 758,
+      "y": 345,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 547,
+      "y": 149,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304544995
+  },
+  {
+    "id": "68691d38-c60f-4a0a-a140-04a5d8290223",
+    "type": "rect",
+    "position": {
+      "x": 226,
+      "y": 462,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 205,
+      "y": 185,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304544997
+  },
+  {
+    "id": "285bc099-d137-40cc-ba92-2ed402d80936",
+    "type": "arrow",
+    "position": {
+      "x": 752,
+      "y": 380,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 384,
+      "y": 437,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304544999
+  },
+  {
+    "id": "8e2936de-0b3a-40a9-94d9-d7d7e7572504",
+    "type": "arrow",
+    "position": {
+      "x": 604,
+      "y": 272,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 347,
+      "y": 492,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545054
+  },
+  {
+    "id": "99cc4a87-29de-4f60-b287-d01ce01cf81f",
+    "type": "rect",
+    "position": {
+      "x": 224,
+      "y": 439,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 569,
+      "y": 291,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545076
+  },
+  {
+    "id": "cc5f389f-b680-447a-9bb4-4c24491fb059",
+    "type": "rect",
+    "position": {
+      "x": 698,
+      "y": 151,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 398,
+      "y": 208,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545134
+  },
+  {
+    "id": "e046594a-d36c-4387-825e-06c033791ef5",
+    "type": "text",
+    "position": {
+      "x": 250,
+      "y": 104,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545148
+  },
+  {
+    "id": "f23d54e6-8d88-49b7-b551-a6bcba6f818d",
+    "type": "rect",
+    "position": {
+      "x": 148,
+      "y": 414,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 435,
+      "y": 195,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545150
+  },
+  {
+    "id": "f92bc667-767a-4956-8aee-38bc94462891",
+    "type": "arrow",
+    "position": {
+      "x": 341,
+      "y": 491,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 634,
+      "y": 141,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545165
+  },
+  {
+    "id": "2dc54716-b01d-40d4-9e0b-48a2ec44c3fb",
+    "type": "rect",
+    "position": {
+      "x": 774,
+      "y": 321,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 686,
+      "y": 285,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545167
+  },
+  {
+    "id": "a38017a6-6cb1-4410-8de4-ceeaa2b1a067",
+    "type": "rect",
+    "position": {
+      "x": 767,
+      "y": 469,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 727,
+      "y": 417,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304545168
+  },
+  {
+    "id": "9bea6bc7-385b-4e3f-9105-68c6edef23e7",
+    "type": "rect",
+    "position": {
+      "x": 318,
+      "y": 496,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 158,
+      "y": 381,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304545179
+  },
+  {
+    "id": "1708ca7e-8828-40cf-b6e5-829a6175fd4f",
+    "type": "text",
+    "position": {
+      "x": 360,
+      "y": 458,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545181
+  },
+  {
+    "id": "eddd36e4-0282-4042-9655-629178d2a6c2",
+    "type": "rect",
+    "position": {
+      "x": 381,
+      "y": 165,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 443,
+      "y": 204,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545226
+  },
+  {
+    "id": "31abfcde-a719-4962-a531-84301ae10e91",
+    "type": "text",
+    "position": {
+      "x": 270,
+      "y": 460,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545242
+  },
+  {
+    "id": "e0454e03-1703-4ba7-9b2f-bb1518da6d79",
+    "type": "text",
+    "position": {
+      "x": 169,
+      "y": 299,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545262
+  },
+  {
+    "id": "39d55c15-5a1b-4e68-9307-f767a98f1427",
+    "type": "text",
+    "position": {
+      "x": 772,
+      "y": 307,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545289
+  },
+  {
+    "id": "b26b765e-ea7e-415d-801c-018eb07a2f99",
+    "type": "arrow",
+    "position": {
+      "x": 740,
+      "y": 308,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 337,
+      "y": 399,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545319
+  },
+  {
+    "id": "a5313662-a984-42ee-91e3-319526fc7408",
+    "type": "text",
+    "position": {
+      "x": 230,
+      "y": 202,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545335
+  },
+  {
+    "id": "319f461b-b333-4148-b2ff-ae60a77dd1fb",
+    "type": "arrow",
+    "position": {
+      "x": 545,
+      "y": 254,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 351,
+      "y": 123,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545338
+  },
+  {
+    "id": "cf71af23-316d-48e5-ab76-eb6e6d05b373",
+    "type": "arrow",
+    "position": {
+      "x": 584,
+      "y": 240,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 200,
+      "y": 188,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545354
+  },
+  {
+    "id": "29d7b867-1b8b-4f15-b7ca-cb102b6869be",
+    "type": "arrow",
+    "position": {
+      "x": 389,
+      "y": 137,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 748,
+      "y": 112,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545357
+  },
+  {
+    "id": "655ed124-ee42-4e24-9bb1-a9b6c959ad7e",
+    "type": "text",
+    "position": {
+      "x": 497,
+      "y": 191,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304545360
+  },
+  {
+    "id": "74acc8ba-fae2-4a14-a3f7-5314decada62",
+    "type": "arrow",
+    "position": {
+      "x": 238,
+      "y": 358,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 677,
+      "y": 153,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304545383
+  },
+  {
+    "id": "c8963f7d-7b59-4233-9a90-a084bf6c2287",
+    "type": "rect",
+    "position": {
+      "x": 674,
+      "y": 164,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 520,
+      "y": 246,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545401
+  },
+  {
+    "id": "b4070aec-4927-4448-b155-ad033ea0c2fa",
+    "type": "rect",
+    "position": {
+      "x": 125,
+      "y": 471,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 725,
+      "y": 129,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304545430
+  },
+  {
+    "id": "7b05abac-d2f4-4b46-a04b-ce8e3b54f1d5",
+    "type": "arrow",
+    "position": {
+      "x": 255,
+      "y": 332,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 410,
+      "y": 215,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545431
+  },
+  {
+    "id": "c4fb3309-05da-4af2-9a73-bbf20472b1a6",
+    "type": "arrow",
+    "position": {
+      "x": 527,
+      "y": 252,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 136,
+      "y": 195,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545447
+  },
+  {
+    "id": "03a071db-21d1-49e6-ab9a-f5343d9bb715",
+    "type": "rect",
+    "position": {
+      "x": 569,
+      "y": 260,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 179,
+      "y": 408,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545449
+  },
+  {
+    "id": "3193a4f3-1362-46a8-8f25-992bc0c0c280",
+    "type": "text",
+    "position": {
+      "x": 459,
+      "y": 206,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545495
+  },
+  {
+    "id": "1da04c9f-6796-4c31-b85e-f6899024c304",
+    "type": "text",
+    "position": {
+      "x": 513,
+      "y": 188,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545545
+  },
+  {
+    "id": "7ca706bf-b8e5-4d87-b5cd-520e2439858d",
+    "type": "text",
+    "position": {
+      "x": 781,
+      "y": 496,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545555
+  },
+  {
+    "id": "5b7b0ff3-a58b-46a7-9ea9-0e0661882da3",
+    "type": "arrow",
+    "position": {
+      "x": 477,
+      "y": 167,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 156,
+      "y": 360,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545556
+  },
+  {
+    "id": "7942472c-bf44-4761-961a-230a569c6e07",
+    "type": "rect",
+    "position": {
+      "x": 312,
+      "y": 491,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 262,
+      "y": 104,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545571
+  },
+  {
+    "id": "5de41ad3-0e42-4a67-8a26-bdc048d42913",
+    "type": "rect",
+    "position": {
+      "x": 704,
+      "y": 248,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 627,
+      "y": 208,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545588
+  },
+  {
+    "id": "7f8f50cf-dd81-41db-ada0-821628a12c35",
+    "type": "rect",
+    "position": {
+      "x": 682,
+      "y": 145,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 214,
+      "y": 159,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304545590
+  },
+  {
+    "id": "2eafa1f5-9645-47ea-924c-3fb742372da9",
+    "type": "rect",
+    "position": {
+      "x": 638,
+      "y": 281,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 178,
+      "y": 243,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304545593
+  },
+  {
+    "id": "426520dd-d010-4e37-bf38-18feb96bc2d4",
+    "type": "text",
+    "position": {
+      "x": 759,
+      "y": 306,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545619
+  },
+  {
+    "id": "b8283f98-d7eb-42f1-8063-81fda465aa38",
+    "type": "rect",
+    "position": {
+      "x": 739,
+      "y": 150,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 636,
+      "y": 383,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545637
+  },
+  {
+    "id": "3d2c39e8-91fd-4729-b481-f1b0c0a5f11a",
+    "type": "arrow",
+    "position": {
+      "x": 773,
+      "y": 459,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 404,
+      "y": 158,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545664
+  },
+  {
+    "id": "b0d9204b-5b49-4e10-9f5b-00811132134b",
+    "type": "arrow",
+    "position": {
+      "x": 535,
+      "y": 375,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 729,
+      "y": 257,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545681
+  },
+  {
+    "id": "c99bf12a-1af4-4fa0-87eb-b9d91f594594",
+    "type": "text",
+    "position": {
+      "x": 240,
+      "y": 274,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545684
+  },
+  {
+    "id": "ee197998-e9f9-4e5b-8221-1ca77fc6151a",
+    "type": "arrow",
+    "position": {
+      "x": 407,
+      "y": 383,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 598,
+      "y": 182,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545710
+  },
+  {
+    "id": "567c7018-eb57-49b8-8fd9-841c26330997",
+    "type": "arrow",
+    "position": {
+      "x": 295,
+      "y": 398,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 498,
+      "y": 326,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545712
+  },
+  {
+    "id": "0adbc3ce-1b6b-4318-8a58-53fac420f905",
+    "type": "rect",
+    "position": {
+      "x": 295,
+      "y": 394,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 468,
+      "y": 265,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304545727
+  },
+  {
+    "id": "e4823093-9fff-44ec-b8e7-c539122692d2",
+    "type": "rect",
+    "position": {
+      "x": 372,
+      "y": 130,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 594,
+      "y": 102,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545772
+  },
+  {
+    "id": "d732a7e4-cd14-4b2f-b8bc-5ed941c6e1d5",
+    "type": "arrow",
+    "position": {
+      "x": 368,
+      "y": 391,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 476,
+      "y": 409,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304545775
+  },
+  {
+    "id": "a86fc5b1-b20f-4f92-b8a7-1bafc9883953",
+    "type": "rect",
+    "position": {
+      "x": 240,
+      "y": 345,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 268,
+      "y": 477,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545819
+  },
+  {
+    "id": "67e74aea-cd3b-4ca8-8796-91d1cf271827",
+    "type": "rect",
+    "position": {
+      "x": 277,
+      "y": 461,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 218,
+      "y": 318,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545820
+  },
+  {
+    "id": "824488d0-5a71-4ebc-b5de-66fd0afcbd1f",
+    "type": "rect",
+    "position": {
+      "x": 641,
+      "y": 471,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 489,
+      "y": 438,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545822
+  },
+  {
+    "id": "bfdf9da6-a1f2-4819-a5cb-810e253eb612",
+    "type": "text",
+    "position": {
+      "x": 394,
+      "y": 386,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304545824
+  },
+  {
+    "id": "68d77717-3093-4e81-ac02-6dc4aaf73b4d",
+    "type": "rect",
+    "position": {
+      "x": 516,
+      "y": 473,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 378,
+      "y": 421,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545834
+  },
+  {
+    "id": "ebc33044-ee91-4d63-9ca8-67af83e33227",
+    "type": "rect",
+    "position": {
+      "x": 320,
+      "y": 425,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 461,
+      "y": 337,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304545836
+  },
+  {
+    "id": "c82c493f-24c3-4a6b-8510-51eb0ceba44c",
+    "type": "arrow",
+    "position": {
+      "x": 665,
+      "y": 232,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 211,
+      "y": 368,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545880
+  },
+  {
+    "id": "42088ba5-cc9b-43f4-a0c8-f8ab36ec2047",
+    "type": "rect",
+    "position": {
+      "x": 525,
+      "y": 405,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 767,
+      "y": 219,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304545896
+  },
+  {
+    "id": "21b891ec-b308-4c73-809d-abf7121a42ad",
+    "type": "arrow",
+    "position": {
+      "x": 648,
+      "y": 422,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 671,
+      "y": 265,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304545900
+  },
+  {
+    "id": "57b6c30f-1690-41f5-8bd1-33a757a5b6cc",
+    "type": "text",
+    "position": {
+      "x": 426,
+      "y": 237,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304545904
+  },
+  {
+    "id": "676fe43d-8509-44e5-ac4d-3fb63ff3ed72",
+    "type": "text",
+    "position": {
+      "x": 572,
+      "y": 148,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304545927
+  },
+  {
+    "id": "a8d0afe3-1e67-4e38-b68b-6d36f77dfd6b",
+    "type": "arrow",
+    "position": {
+      "x": 785,
+      "y": 240,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 179,
+      "y": 195,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304545962
+  },
+  {
+    "id": "f6ecc957-f200-4fc3-8b41-e6f4baeb5926",
+    "type": "text",
+    "position": {
+      "x": 246,
+      "y": 166,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304545974
+  },
+  {
+    "id": "31129659-ac61-46ef-b332-472b1dc89756",
+    "type": "rect",
+    "position": {
+      "x": 569,
+      "y": 142,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 721,
+      "y": 196,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546021
+  },
+  {
+    "id": "d7465ab6-e10b-4b31-a307-8624d2fcdd18",
+    "type": "rect",
+    "position": {
+      "x": 125,
+      "y": 427,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 748,
+      "y": 107,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546036
+  },
+  {
+    "id": "fceed567-f993-45ef-83b9-5bb2a651fe50",
+    "type": "text",
+    "position": {
+      "x": 702,
+      "y": 343,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546039
+  },
+  {
+    "id": "8013eacb-58f7-4e08-be9e-e785cd443fb7",
+    "type": "arrow",
+    "position": {
+      "x": 536,
+      "y": 307,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 514,
+      "y": 127,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546048
+  },
+  {
+    "id": "2079a0db-eb2b-402c-8717-acb8584b0c28",
+    "type": "rect",
+    "position": {
+      "x": 170,
+      "y": 255,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 486,
+      "y": 183,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546053
+  },
+  {
+    "id": "6ff856cd-f1ee-479a-bf55-04c8e1649e52",
+    "type": "text",
+    "position": {
+      "x": 486,
+      "y": 307,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546068
+  },
+  {
+    "id": "ff61f383-43ee-4d10-9496-2f0ec1fa7d92",
+    "type": "text",
+    "position": {
+      "x": 344,
+      "y": 346,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546084
+  },
+  {
+    "id": "67608514-6c28-47ed-ba96-a8b121c65fba",
+    "type": "arrow",
+    "position": {
+      "x": 433,
+      "y": 147,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 620,
+      "y": 146,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546090
+  },
+  {
+    "id": "c4830fc8-c182-4750-a1cc-de5b7354271a",
+    "type": "rect",
+    "position": {
+      "x": 511,
+      "y": 433,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 391,
+      "y": 436,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546132
+  },
+  {
+    "id": "68b92860-4050-452e-a8bc-85790bd53882",
+    "type": "arrow",
+    "position": {
+      "x": 725,
+      "y": 322,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 356,
+      "y": 492,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546135
+  },
+  {
+    "id": "2d93e42a-a444-42dd-8f28-3e9414a6b42b",
+    "type": "arrow",
+    "position": {
+      "x": 694,
+      "y": 267,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 185,
+      "y": 130,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546139
+  },
+  {
+    "id": "28ec028b-5c94-4239-a8ab-014ae40a52f9",
+    "type": "arrow",
+    "position": {
+      "x": 613,
+      "y": 271,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 397,
+      "y": 104,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546142
+  },
+  {
+    "id": "f35d8a49-7187-4a98-b9af-64590742d6b7",
+    "type": "text",
+    "position": {
+      "x": 544,
+      "y": 385,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546145
+  },
+  {
+    "id": "68978a69-994e-4573-bef1-31ac8744ecd1",
+    "type": "rect",
+    "position": {
+      "x": 669,
+      "y": 207,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 701,
+      "y": 470,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546162
+  },
+  {
+    "id": "76cee1dd-fd8b-4539-a88a-591c59461f6f",
+    "type": "text",
+    "position": {
+      "x": 749,
+      "y": 139,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546172
+  },
+  {
+    "id": "1d974394-90e0-486b-af30-16a6ce07dc06",
+    "type": "arrow",
+    "position": {
+      "x": 781,
+      "y": 114,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 634,
+      "y": 258,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546194
+  },
+  {
+    "id": "bdf8b325-047d-4355-b898-6336ce3be2ba",
+    "type": "arrow",
+    "position": {
+      "x": 558,
+      "y": 194,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 359,
+      "y": 388,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546196
+  },
+  {
+    "id": "4b72d784-4cbe-4cca-bf83-14b3d34fc5db",
+    "type": "arrow",
+    "position": {
+      "x": 507,
+      "y": 471,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 751,
+      "y": 422,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546224
+  },
+  {
+    "id": "b41654fd-dfdf-4d26-978e-37fadd437443",
+    "type": "arrow",
+    "position": {
+      "x": 221,
+      "y": 210,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 621,
+      "y": 395,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546257
+  },
+  {
+    "id": "34d902f7-52ba-49c2-b316-ff8a54226ecc",
+    "type": "rect",
+    "position": {
+      "x": 252,
+      "y": 112,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 310,
+      "y": 466,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546259
+  },
+  {
+    "id": "4ce9e175-815f-4e2a-ab37-e88d10c0fb5a",
+    "type": "arrow",
+    "position": {
+      "x": 480,
+      "y": 401,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 414,
+      "y": 177,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546301
+  },
+  {
+    "id": "e61ff5be-94a2-40af-9d7f-1c3e0a8177ac",
+    "type": "rect",
+    "position": {
+      "x": 488,
+      "y": 373,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 140,
+      "y": 141,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546303
+  },
+  {
+    "id": "d626012e-388f-4715-8ff2-678a68d2932d",
+    "type": "text",
+    "position": {
+      "x": 271,
+      "y": 362,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546304
+  },
+  {
+    "id": "52d5a8b0-ade6-480d-8106-5594ec4d902d",
+    "type": "rect",
+    "position": {
+      "x": 246,
+      "y": 232,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 522,
+      "y": 189,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546316
+  },
+  {
+    "id": "3cdf6148-7e43-4978-8876-f6cdb8f1f526",
+    "type": "arrow",
+    "position": {
+      "x": 685,
+      "y": 390,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 217,
+      "y": 410,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546351
+  },
+  {
+    "id": "c8fed8aa-e2ae-4b5a-9be5-fc6cb0ff5cc1",
+    "type": "text",
+    "position": {
+      "x": 486,
+      "y": 149,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546356
+  },
+  {
+    "id": "8b096144-0c01-4394-bf7c-d7f2ed3806a5",
+    "type": "rect",
+    "position": {
+      "x": 231,
+      "y": 368,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 467,
+      "y": 203,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546379
+  },
+  {
+    "id": "0b05c1ca-579c-43cb-8ad9-9e71ecfe6c9c",
+    "type": "arrow",
+    "position": {
+      "x": 439,
+      "y": 254,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 156,
+      "y": 435,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546396
+  },
+  {
+    "id": "3dea21bd-83ec-4e0b-abf7-34376f8bf4e3",
+    "type": "text",
+    "position": {
+      "x": 610,
+      "y": 381,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546410
+  },
+  {
+    "id": "0d7a1c09-6aad-4bbc-999f-f8926b45ecc4",
+    "type": "rect",
+    "position": {
+      "x": 711,
+      "y": 470,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 377,
+      "y": 129,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546426
+  },
+  {
+    "id": "fde0b6d0-6cf3-431c-979c-beccf70c1b54",
+    "type": "text",
+    "position": {
+      "x": 312,
+      "y": 325,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546428
+  },
+  {
+    "id": "987027a5-d765-4ff0-9024-197b13fa3352",
+    "type": "rect",
+    "position": {
+      "x": 309,
+      "y": 434,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 310,
+      "y": 149,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546436
+  },
+  {
+    "id": "d3b5939c-be9d-4b6c-b0bb-2acc7d4f3391",
+    "type": "rect",
+    "position": {
+      "x": 530,
+      "y": 170,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 464,
+      "y": 363,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546457
+  },
+  {
+    "id": "8e2d4651-9fde-4019-8079-65fc201acc26",
+    "type": "arrow",
+    "position": {
+      "x": 610,
+      "y": 331,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 686,
+      "y": 174,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546459
+  },
+  {
+    "id": "ec50324c-7e38-4d36-81f9-73ec049763bb",
+    "type": "rect",
+    "position": {
+      "x": 385,
+      "y": 369,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 729,
+      "y": 165,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546472
+  },
+  {
+    "id": "13f7f3db-3bf2-4acc-82e5-dee1efb0b78d",
+    "type": "text",
+    "position": {
+      "x": 774,
+      "y": 214,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546503
+  },
+  {
+    "id": "fe2872e0-bdb3-434b-a843-266146b62bb1",
+    "type": "rect",
+    "position": {
+      "x": 661,
+      "y": 359,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 628,
+      "y": 316,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546505
+  },
+  {
+    "id": "457fd67f-b137-45fb-ac87-de29bde8df79",
+    "type": "arrow",
+    "position": {
+      "x": 381,
+      "y": 422,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 635,
+      "y": 307,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546551
+  },
+  {
+    "id": "5b364e82-3271-4ebd-9ff8-4aed2586037f",
+    "type": "arrow",
+    "position": {
+      "x": 214,
+      "y": 231,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 323,
+      "y": 188,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546581
+  },
+  {
+    "id": "c8919154-625c-432d-b849-4acccd40b409",
+    "type": "rect",
+    "position": {
+      "x": 420,
+      "y": 169,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 193,
+      "y": 104,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546583
+  },
+  {
+    "id": "92f10831-8696-4f14-872b-6605affd65b0",
+    "type": "rect",
+    "position": {
+      "x": 462,
+      "y": 281,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 634,
+      "y": 139,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546599
+  },
+  {
+    "id": "3f2ec4bf-dd0a-4cb5-9fed-3985c52bb122",
+    "type": "arrow",
+    "position": {
+      "x": 776,
+      "y": 485,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 249,
+      "y": 466,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546612
+  },
+  {
+    "id": "b5ecc721-a3be-4f21-a0f3-ce7d41f659b1",
+    "type": "arrow",
+    "position": {
+      "x": 214,
+      "y": 402,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 788,
+      "y": 213,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546659
+  },
+  {
+    "id": "1a14dc1b-a9d6-4c3e-9597-2b83de860c9a",
+    "type": "arrow",
+    "position": {
+      "x": 443,
+      "y": 436,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 534,
+      "y": 229,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546675
+  },
+  {
+    "id": "e2a4ea78-5ee3-4488-ae8c-e7b68db8d15f",
+    "type": "rect",
+    "position": {
+      "x": 480,
+      "y": 250,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 623,
+      "y": 403,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546677
+  },
+  {
+    "id": "221dcd98-7acf-4889-b444-5fb5dd8a5bf3",
+    "type": "text",
+    "position": {
+      "x": 693,
+      "y": 345,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546679
+  },
+  {
+    "id": "bc6de289-1b43-4339-91bc-f89b2c03253e",
+    "type": "text",
+    "position": {
+      "x": 261,
+      "y": 178,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546690
+  },
+  {
+    "id": "7a6b626d-e23b-46fe-b332-e94ad20e84e9",
+    "type": "arrow",
+    "position": {
+      "x": 369,
+      "y": 183,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 432,
+      "y": 322,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546706
+  },
+  {
+    "id": "e81dbe0d-e7e2-49f1-94b4-53dd6b68ce88",
+    "type": "arrow",
+    "position": {
+      "x": 208,
+      "y": 176,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 187,
+      "y": 326,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546767
+  },
+  {
+    "id": "d50c1cca-2455-4b70-8654-6c39a526a824",
+    "type": "text",
+    "position": {
+      "x": 718,
+      "y": 418,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546786
+  },
+  {
+    "id": "6e0fa6cc-2378-4747-bf57-c2f9645aecd4",
+    "type": "text",
+    "position": {
+      "x": 126,
+      "y": 274,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546791
+  },
+  {
+    "id": "8a536f3e-6c92-4a08-af4a-f1a243c178fc",
+    "type": "rect",
+    "position": {
+      "x": 795,
+      "y": 143,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 492,
+      "y": 425,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304546814
+  },
+  {
+    "id": "340e0060-0469-4165-9a93-fbae7e3656b4",
+    "type": "text",
+    "position": {
+      "x": 234,
+      "y": 148,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546817
+  },
+  {
+    "id": "2da669dc-2f18-47f7-afa7-8b44b5b589af",
+    "type": "arrow",
+    "position": {
+      "x": 650,
+      "y": 197,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 105,
+      "y": 159,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546861
+  },
+  {
+    "id": "7f1ae6b5-370e-4c44-8ce4-16ecfcab5357",
+    "type": "arrow",
+    "position": {
+      "x": 377,
+      "y": 171,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 771,
+      "y": 139,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304546862
+  },
+  {
+    "id": "aecc4063-b56b-4aa0-89d9-a757c4cde3c9",
+    "type": "rect",
+    "position": {
+      "x": 800,
+      "y": 196,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 142,
+      "y": 346,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304546869
+  },
+  {
+    "id": "e143198d-871a-4691-a044-f5ec1af6e7ed",
+    "type": "arrow",
+    "position": {
+      "x": 390,
+      "y": 158,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 395,
+      "y": 255,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546892
+  },
+  {
+    "id": "1bf2e423-f4c5-41ed-8640-499361276dd0",
+    "type": "rect",
+    "position": {
+      "x": 531,
+      "y": 299,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 246,
+      "y": 318,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304546911
+  },
+  {
+    "id": "ccd03812-91a0-4b0d-89fe-2637b19d7c70",
+    "type": "rect",
+    "position": {
+      "x": 505,
+      "y": 158,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 664,
+      "y": 337,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304546956
+  },
+  {
+    "id": "9daac08c-572b-4ade-a8a7-126b61713a5a",
+    "type": "text",
+    "position": {
+      "x": 235,
+      "y": 456,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304546959
+  },
+  {
+    "id": "5df74eda-535f-4d36-975f-7e9fd23a40d9",
+    "type": "arrow",
+    "position": {
+      "x": 650,
+      "y": 456,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 651,
+      "y": 494,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304546969
+  },
+  {
+    "id": "e61d2b62-281f-430a-9391-0bc1cb9b0899",
+    "type": "rect",
+    "position": {
+      "x": 648,
+      "y": 106,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 763,
+      "y": 142,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304546972
+  },
+  {
+    "id": "ce0cd431-2ad5-42c3-9c3e-b87e0fbc22ed",
+    "type": "text",
+    "position": {
+      "x": 298,
+      "y": 199,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547002
+  },
+  {
+    "id": "bc4a95fe-6cd5-4b00-a686-4e3de18f7065",
+    "type": "arrow",
+    "position": {
+      "x": 190,
+      "y": 132,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 749,
+      "y": 233,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304547006
+  },
+  {
+    "id": "9139cfeb-e0f5-429e-9ffa-72edfedced9c",
+    "type": "rect",
+    "position": {
+      "x": 269,
+      "y": 183,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 123,
+      "y": 315,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304547016
+  },
+  {
+    "id": "25e18764-bf5c-487f-acf7-aea1924e26d2",
+    "type": "arrow",
+    "position": {
+      "x": 432,
+      "y": 356,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 749,
+      "y": 496,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304547049
+  },
+  {
+    "id": "959c9a7d-3820-4149-9377-2a3251ad8bbc",
+    "type": "arrow",
+    "position": {
+      "x": 312,
+      "y": 293,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 670,
+      "y": 327,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304547096
+  },
+  {
+    "id": "8f1ffe60-e836-4440-8cfa-9252a208cfe7",
+    "type": "text",
+    "position": {
+      "x": 280,
+      "y": 356,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304547127
+  },
+  {
+    "id": "e89b9cb1-53f3-42a8-955f-630bc6acca13",
+    "type": "text",
+    "position": {
+      "x": 102,
+      "y": 351,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304547131
+  },
+  {
+    "id": "ee93b82d-b941-4bb4-9603-c5e1a0ea6172",
+    "type": "arrow",
+    "position": {
+      "x": 169,
+      "y": 383,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 478,
+      "y": 173,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304547137
+  },
+  {
+    "id": "d92a4aee-e7da-4dea-8858-667bc0991f1f",
+    "type": "text",
+    "position": {
+      "x": 635,
+      "y": 204,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304547144
+  },
+  {
+    "id": "a2ed0e9a-67ee-4d8b-a13a-92a274ce76d2",
+    "type": "arrow",
+    "position": {
+      "x": 159,
+      "y": 257,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 196,
+      "y": 410,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547174
+  },
+  {
+    "id": "f5672fbc-4b52-4b75-a576-d57ae43b5415",
+    "type": "arrow",
+    "position": {
+      "x": 618,
+      "y": 244,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 384,
+      "y": 433,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304547177
+  },
+  {
+    "id": "bd603931-830a-4f41-b9b8-f1fc424f906e",
+    "type": "text",
+    "position": {
+      "x": 581,
+      "y": 148,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "2bd2b16b-9ecf-4071-827a-6a95ea73e9c6",
+    "userName": "User-7",
+    "createdAt": 1780304547188
+  },
+  {
+    "id": "cabd1b60-5a8f-4ccf-8a14-4a9e54b69b46",
+    "type": "arrow",
+    "position": {
+      "x": 300,
+      "y": 319,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 627,
+      "y": 332,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304547225
+  },
+  {
+    "id": "ecfe905e-c98f-4681-ad9a-b6d573e3956c",
+    "type": "arrow",
+    "position": {
+      "x": 191,
+      "y": 186,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 597,
+      "y": 392,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304547228
+  },
+  {
+    "id": "e8240b44-99d9-4a24-8688-4c4132f0cd1a",
+    "type": "text",
+    "position": {
+      "x": 472,
+      "y": 188,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1bcbf32e-a659-4bed-9c1e-b34231780760",
+    "userName": "User-4",
+    "createdAt": 1780304547238
+  },
+  {
+    "id": "6683c373-0963-46ed-a228-9e72c161f7e0",
+    "type": "arrow",
+    "position": {
+      "x": 131,
+      "y": 452,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 779,
+      "y": 392,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304547240
+  },
+  {
+    "id": "9bdff676-ce54-4833-9da5-a4914174d10a",
+    "type": "arrow",
+    "position": {
+      "x": 650,
+      "y": 307,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 499,
+      "y": 130,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304547242
+  },
+  {
+    "id": "60845f50-23b0-4941-8bf7-de7724f6ab96",
+    "type": "arrow",
+    "position": {
+      "x": 665,
+      "y": 189,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 241,
+      "y": 192,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304547300
+  },
+  {
+    "id": "7584fab2-447b-4276-8ead-116cb9ade9ef",
+    "type": "arrow",
+    "position": {
+      "x": 138,
+      "y": 105,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 363,
+      "y": 244,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304547330
+  },
+  {
+    "id": "434da02a-e038-4f59-8937-fd24b13258f0",
+    "type": "arrow",
+    "position": {
+      "x": 418,
+      "y": 305,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 598,
+      "y": 142,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304547333
+  },
+  {
+    "id": "3e5980d9-4b12-4558-a261-a5ec31c82a44",
+    "type": "rect",
+    "position": {
+      "x": 146,
+      "y": 108,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 703,
+      "y": 338,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "fe372503-2af0-4335-a64a-8ebb5197a065",
+    "userName": "User-5",
+    "createdAt": 1780304547366
+  },
+  {
+    "id": "97d24357-12b1-40cb-8227-c350871d3925",
+    "type": "rect",
+    "position": {
+      "x": 232,
+      "y": 171,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 263,
+      "y": 476,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547369
+  },
+  {
+    "id": "74dadce0-ccc1-4c0e-960f-94041843939b",
+    "type": "text",
+    "position": {
+      "x": 437,
+      "y": 204,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304547391
+  },
+  {
+    "id": "1514f514-afaf-4515-97ab-081d30c154b3",
+    "type": "rect",
+    "position": {
+      "x": 721,
+      "y": 205,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 600,
+      "y": 470,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "e38c0d93-984e-468f-9009-aa6c1fa600af",
+    "userName": "User-1",
+    "createdAt": 1780304547437
+  },
+  {
+    "id": "3995b5e8-25f1-4012-94aa-8305b606aee8",
+    "type": "text",
+    "position": {
+      "x": 784,
+      "y": 300,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "33a0ab26-3850-4f04-811e-1d573a1a0c8a",
+    "userName": "User-2",
+    "createdAt": 1780304547489
+  },
+  {
+    "id": "d7ee7b7d-0544-4908-974c-6992c3a3818b",
+    "type": "text",
+    "position": {
+      "x": 227,
+      "y": 133,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304547493
+  },
+  {
+    "id": "5111b55f-dea9-458a-bc5e-e5effe65f33f",
+    "type": "arrow",
+    "position": {
+      "x": 283,
+      "y": 290,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 745,
+      "y": 230,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304547547
+  },
+  {
+    "id": "e3671242-0fb9-4e0e-82df-9d9deb6b6c8c",
+    "type": "text",
+    "position": {
+      "x": 375,
+      "y": 494,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547549
+  },
+  {
+    "id": "c7b07f8e-b533-41a8-9acf-ab4f72c64f02",
+    "type": "arrow",
+    "position": {
+      "x": 734,
+      "y": 365,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 581,
+      "y": 421,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547627
+  },
+  {
+    "id": "d945238c-16f6-4b17-9a74-9d964bc44507",
+    "type": "text",
+    "position": {
+      "x": 744,
+      "y": 406,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "30e8bb95-10e9-413b-8571-b3ffef7bc78a",
+    "userName": "User-6",
+    "createdAt": 1780304547631
+  },
+  {
+    "id": "d3fda969-e7b5-418f-82a3-aa35184c0361",
+    "type": "rect",
+    "position": {
+      "x": 629,
+      "y": 208,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 222,
+      "y": 170,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "7dd0bd0d-b36d-4392-9518-3572233a2078",
+    "userName": "User-8",
+    "createdAt": 1780304547641
+  },
+  {
+    "id": "3a65e8c6-0c2e-4a90-9ad6-d729015eb45b",
+    "type": "arrow",
+    "position": {
+      "x": 174,
+      "y": 278,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 723,
+      "y": 204,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547704
+  },
+  {
+    "id": "c9e62a09-1c1a-4f68-aed7-24284d999369",
+    "type": "rect",
+    "position": {
+      "x": 784,
+      "y": 284,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 339,
+      "y": 422,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room",
+    "userId": "1c115f52-5023-411b-82a0-c5e6664234d8",
+    "userName": "User-3",
+    "createdAt": 1780304547877
+  },
+  {
+    "id": "f4efdcd6-da4c-4959-8445-1428d6625ab2",
+    "type": "rect",
+    "position": {
+      "x": 269,
+      "y": 432,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 629,
+      "y": 100,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304622873
+  },
+  {
+    "id": "4113c481-6b5c-4dda-9d12-66c78144d761",
+    "type": "arrow",
+    "position": {
+      "x": 419,
+      "y": 314,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 645,
+      "y": 379,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304622876
+  },
+  {
+    "id": "e09c6a00-b6db-4fdf-a91e-c9a2c680cd3f",
+    "type": "text",
+    "position": {
+      "x": 548,
+      "y": 315,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304622883
+  },
+  {
+    "id": "5dece45e-91bd-4389-9369-52c924c472b0",
+    "type": "arrow",
+    "position": {
+      "x": 769,
+      "y": 454,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 472,
+      "y": 100,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304622887
+  },
+  {
+    "id": "ee44caaa-569e-4aca-9486-0d3c5128b627",
+    "type": "text",
+    "position": {
+      "x": 748,
+      "y": 385,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304622890
+  },
+  {
+    "id": "92c115ba-6ab5-4a67-bddb-fc350f562ab6",
+    "type": "arrow",
+    "position": {
+      "x": 541,
+      "y": 290,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 566,
+      "y": 429,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304622893
+  },
+  {
+    "id": "9c1b5a70-d0c1-4b2f-991c-e6bdd41d44e6",
+    "type": "arrow",
+    "position": {
+      "x": 436,
+      "y": 139,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 303,
+      "y": 391,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304622896
+  },
+  {
+    "id": "5f583cfa-a6aa-46c7-86b2-6e1ea498ed10",
+    "type": "text",
+    "position": {
+      "x": 591,
+      "y": 495,
+      "z": 0
+    },
+    "text": "标注 1",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304622899
+  },
+  {
+    "id": "13621d17-7c5c-4ef3-a452-f98b44314d78",
+    "type": "rect",
+    "position": {
+      "x": 270,
+      "y": 423,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 227,
+      "y": 234,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304622934
+  },
+  {
+    "id": "1782c223-055f-4a65-9a3d-5e60ffec25b4",
+    "type": "rect",
+    "position": {
+      "x": 170,
+      "y": 145,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 118,
+      "y": 147,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304622937
+  },
+  {
+    "id": "904cccb7-4b4e-4704-9f38-941a51b2b566",
+    "type": "arrow",
+    "position": {
+      "x": 239,
+      "y": 456,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 103,
+      "y": 468,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304622969
+  },
+  {
+    "id": "143ca84f-272c-4afa-b30d-36e28349805e",
+    "type": "text",
+    "position": {
+      "x": 690,
+      "y": 433,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304622971
+  },
+  {
+    "id": "0b7495f4-fb6d-4500-b620-f4999bc0a614",
+    "type": "text",
+    "position": {
+      "x": 647,
+      "y": 375,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623014
+  },
+  {
+    "id": "cd3034c4-eea2-4136-9f8b-b18546d6a7dd",
+    "type": "rect",
+    "position": {
+      "x": 131,
+      "y": 155,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 460,
+      "y": 228,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304623027
+  },
+  {
+    "id": "1b243587-e237-430f-99eb-d2be360c9aed",
+    "type": "arrow",
+    "position": {
+      "x": 525,
+      "y": 100,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 678,
+      "y": 409,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623044
+  },
+  {
+    "id": "c1d28695-feec-4a33-b764-adf25afc6015",
+    "type": "arrow",
+    "position": {
+      "x": 455,
+      "y": 367,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 330,
+      "y": 433,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623048
+  },
+  {
+    "id": "2ce1432b-306d-4257-82c6-32285a2aa0c4",
+    "type": "arrow",
+    "position": {
+      "x": 198,
+      "y": 286,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 428,
+      "y": 280,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623059
+  },
+  {
+    "id": "d5b1239a-5303-4c1e-a256-269a6613dbdc",
+    "type": "rect",
+    "position": {
+      "x": 674,
+      "y": 490,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 350,
+      "y": 374,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623064
+  },
+  {
+    "id": "a94c93c5-2402-4083-9da2-96216604eda7",
+    "type": "arrow",
+    "position": {
+      "x": 555,
+      "y": 347,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 480,
+      "y": 334,
+      "z": 0
+    },
+    "text": "标注 2",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623071
+  },
+  {
+    "id": "65bf4ee3-c26b-4028-8dfa-a2e2830219b3",
+    "type": "arrow",
+    "position": {
+      "x": 430,
+      "y": 249,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 415,
+      "y": 441,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623091
+  },
+  {
+    "id": "0de72ae2-20e6-41d6-9b85-e187abf84217",
+    "type": "rect",
+    "position": {
+      "x": 657,
+      "y": 184,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 362,
+      "y": 285,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623104
+  },
+  {
+    "id": "8a77f8a1-7112-4a9b-9659-1bf59e9cea95",
+    "type": "rect",
+    "position": {
+      "x": 781,
+      "y": 235,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 204,
+      "y": 373,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623141
+  },
+  {
+    "id": "3d1f3359-6f1a-4f3d-abf5-ebf19c421c6c",
+    "type": "arrow",
+    "position": {
+      "x": 210,
+      "y": 318,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 789,
+      "y": 263,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623187
+  },
+  {
+    "id": "5f85eb20-fe8f-4f12-86d5-302ca3b8d6da",
+    "type": "arrow",
+    "position": {
+      "x": 346,
+      "y": 318,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 286,
+      "y": 348,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623190
+  },
+  {
+    "id": "bc99d633-1935-4313-916c-4d0ac0ae5094",
+    "type": "rect",
+    "position": {
+      "x": 429,
+      "y": 362,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 709,
+      "y": 339,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623194
+  },
+  {
+    "id": "e2574a89-079b-4dc7-a16b-2aa5451c3fb6",
+    "type": "rect",
+    "position": {
+      "x": 579,
+      "y": 442,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 495,
+      "y": 381,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304623198
+  },
+  {
+    "id": "72f06c72-a569-4bda-b7e3-bc66c71fa251",
+    "type": "rect",
+    "position": {
+      "x": 221,
+      "y": 288,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 495,
+      "y": 100,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623216
+  },
+  {
+    "id": "6c81fd09-0f5c-4b8e-8637-14e847bd7b28",
+    "type": "rect",
+    "position": {
+      "x": 699,
+      "y": 135,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 796,
+      "y": 314,
+      "z": 0
+    },
+    "text": "标注 3",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623230
+  },
+  {
+    "id": "9b041cb0-6297-42a5-9d69-cf99a87a4603",
+    "type": "rect",
+    "position": {
+      "x": 552,
+      "y": 292,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 386,
+      "y": 470,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623246
+  },
+  {
+    "id": "0a6e8646-dcf4-42d2-94a2-780bb52ab0b0",
+    "type": "rect",
+    "position": {
+      "x": 625,
+      "y": 101,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 432,
+      "y": 237,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623264
+  },
+  {
+    "id": "40e60499-7258-4fc8-a8ef-fd266d13666f",
+    "type": "rect",
+    "position": {
+      "x": 489,
+      "y": 466,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 363,
+      "y": 248,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623268
+  },
+  {
+    "id": "195698e6-e902-4c87-b545-bf7c2fb67164",
+    "type": "text",
+    "position": {
+      "x": 242,
+      "y": 384,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623294
+  },
+  {
+    "id": "41b1126d-62c0-4b4e-b879-9484fb20c66a",
+    "type": "text",
+    "position": {
+      "x": 634,
+      "y": 211,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623297
+  },
+  {
+    "id": "27902481-1acf-4318-b2cd-48b9dc754df3",
+    "type": "rect",
+    "position": {
+      "x": 119,
+      "y": 364,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 405,
+      "y": 226,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623326
+  },
+  {
+    "id": "cd6ab06d-2cc3-45e1-b94b-513992215062",
+    "type": "rect",
+    "position": {
+      "x": 481,
+      "y": 213,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 563,
+      "y": 303,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623341
+  },
+  {
+    "id": "cd09c05c-1c73-457e-8900-fcfdb83b5d70",
+    "type": "arrow",
+    "position": {
+      "x": 619,
+      "y": 384,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 341,
+      "y": 313,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304623372
+  },
+  {
+    "id": "0112425e-0e74-41bb-8bfa-242289fdff56",
+    "type": "text",
+    "position": {
+      "x": 578,
+      "y": 484,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623390
+  },
+  {
+    "id": "01396e58-2c49-432e-a294-76fddf2d6563",
+    "type": "rect",
+    "position": {
+      "x": 187,
+      "y": 313,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 168,
+      "y": 252,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623393
+  },
+  {
+    "id": "0bc9b5ce-b97a-4249-a848-e93ea33176fe",
+    "type": "arrow",
+    "position": {
+      "x": 585,
+      "y": 422,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 798,
+      "y": 464,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623419
+  },
+  {
+    "id": "92ebbe63-a0b2-478a-948e-ae5494cb0025",
+    "type": "rect",
+    "position": {
+      "x": 644,
+      "y": 492,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 508,
+      "y": 231,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623437
+  },
+  {
+    "id": "2448134e-1df9-4c2d-b42d-8b66e768bcf8",
+    "type": "text",
+    "position": {
+      "x": 361,
+      "y": 318,
+      "z": 0
+    },
+    "text": "标注 4",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623443
+  },
+  {
+    "id": "85b17051-ba2e-44a1-bc9e-d269b0c54065",
+    "type": "rect",
+    "position": {
+      "x": 694,
+      "y": 468,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 260,
+      "y": 125,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623467
+  },
+  {
+    "id": "1cd10244-bfd2-434d-baf5-22dc740781fd",
+    "type": "arrow",
+    "position": {
+      "x": 188,
+      "y": 273,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 294,
+      "y": 452,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623471
+  },
+  {
+    "id": "ea55915c-f09f-4206-9cad-8b3a2a859c05",
+    "type": "text",
+    "position": {
+      "x": 306,
+      "y": 466,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623515
+  },
+  {
+    "id": "b15a0171-0ffd-4fe3-a0c0-802d589e7772",
+    "type": "arrow",
+    "position": {
+      "x": 135,
+      "y": 390,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 565,
+      "y": 165,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623530
+  },
+  {
+    "id": "00adc234-33d6-428b-90f5-46fee73289bc",
+    "type": "arrow",
+    "position": {
+      "x": 776,
+      "y": 176,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 791,
+      "y": 175,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304623546
+  },
+  {
+    "id": "bd5b66b6-e6a8-4791-83f3-90748b3b7ba7",
+    "type": "rect",
+    "position": {
+      "x": 657,
+      "y": 486,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 450,
+      "y": 393,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623549
+  },
+  {
+    "id": "aec5de01-be05-4578-ade5-917b0cc0b4f2",
+    "type": "text",
+    "position": {
+      "x": 144,
+      "y": 416,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623596
+  },
+  {
+    "id": "5c07d7a5-3820-4ad2-a8f1-24e34eaae6fe",
+    "type": "arrow",
+    "position": {
+      "x": 690,
+      "y": 277,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 532,
+      "y": 275,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623603
+  },
+  {
+    "id": "5e105be5-2793-495b-b794-40d421b5f3e9",
+    "type": "rect",
+    "position": {
+      "x": 243,
+      "y": 264,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 721,
+      "y": 229,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623609
+  },
+  {
+    "id": "25d35ead-e1be-44fe-942c-79d7d579925b",
+    "type": "rect",
+    "position": {
+      "x": 210,
+      "y": 317,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 790,
+      "y": 492,
+      "z": 0
+    },
+    "text": "标注 5",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623612
+  },
+  {
+    "id": "6fdb0f3d-c045-45cb-ab67-d73f3459c72a",
+    "type": "arrow",
+    "position": {
+      "x": 402,
+      "y": 254,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 581,
+      "y": 309,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623616
+  },
+  {
+    "id": "a893f254-00b4-4231-9575-318e76425601",
+    "type": "rect",
+    "position": {
+      "x": 617,
+      "y": 487,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 162,
+      "y": 223,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623621
+  },
+  {
+    "id": "a63fa107-ca7e-429d-aeac-1e5590efb60b",
+    "type": "arrow",
+    "position": {
+      "x": 111,
+      "y": 278,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 228,
+      "y": 171,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623642
+  },
+  {
+    "id": "60960eb2-824c-428d-9515-4713ec8bd46f",
+    "type": "text",
+    "position": {
+      "x": 152,
+      "y": 100,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623689
+  },
+  {
+    "id": "4e84d425-848d-4aee-8e44-0ce83d3e323f",
+    "type": "rect",
+    "position": {
+      "x": 182,
+      "y": 384,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 508,
+      "y": 463,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623703
+  },
+  {
+    "id": "6935a52d-f804-4249-9ad3-4bd65262c812",
+    "type": "rect",
+    "position": {
+      "x": 308,
+      "y": 170,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 138,
+      "y": 385,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623706
+  },
+  {
+    "id": "b3a84366-cd78-4859-a927-d53ddd5ddc08",
+    "type": "arrow",
+    "position": {
+      "x": 452,
+      "y": 258,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 695,
+      "y": 226,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623737
+  },
+  {
+    "id": "a156640b-718c-44b0-9f63-1707f15a5f5d",
+    "type": "arrow",
+    "position": {
+      "x": 634,
+      "y": 217,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 407,
+      "y": 121,
+      "z": 0
+    },
+    "text": "标注 6",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304623740
+  },
+  {
+    "id": "36bf7694-24a9-4201-ab5e-ff78f11ab4e9",
+    "type": "rect",
+    "position": {
+      "x": 178,
+      "y": 401,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 142,
+      "y": 113,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623765
+  },
+  {
+    "id": "0b9770fa-a32d-40dc-93e5-477c8ec866e3",
+    "type": "rect",
+    "position": {
+      "x": 368,
+      "y": 468,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 642,
+      "y": 423,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623782
+  },
+  {
+    "id": "d231f744-93b1-49fd-9f53-ccd5aa57b555",
+    "type": "text",
+    "position": {
+      "x": 335,
+      "y": 112,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623796
+  },
+  {
+    "id": "91d45f8e-9771-4520-a70e-73403f28398d",
+    "type": "rect",
+    "position": {
+      "x": 186,
+      "y": 500,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 754,
+      "y": 294,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623812
+  },
+  {
+    "id": "9f146cd6-91de-4ccb-b48d-bcf4dad1e44f",
+    "type": "text",
+    "position": {
+      "x": 213,
+      "y": 366,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304623844
+  },
+  {
+    "id": "4f65a6e7-9d29-4227-8b8a-d6594ae803b6",
+    "type": "text",
+    "position": {
+      "x": 282,
+      "y": 120,
+      "z": 0
+    },
+    "text": "标注 7",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304623875
+  },
+  {
+    "id": "448de1ae-1986-460a-8a09-504cb3985037",
+    "type": "text",
+    "position": {
+      "x": 594,
+      "y": 120,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623880
+  },
+  {
+    "id": "c1d74dfb-4cfc-441a-9dc2-1124297b37c8",
+    "type": "arrow",
+    "position": {
+      "x": 176,
+      "y": 405,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 113,
+      "y": 457,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304623907
+  },
+  {
+    "id": "017a666d-d2d3-47bb-8ac0-26e0e5236157",
+    "type": "rect",
+    "position": {
+      "x": 206,
+      "y": 191,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 353,
+      "y": 349,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623911
+  },
+  {
+    "id": "0e5b3af0-3971-4e1a-b5f3-80abd5d02545",
+    "type": "rect",
+    "position": {
+      "x": 417,
+      "y": 335,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 189,
+      "y": 424,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304623938
+  },
+  {
+    "id": "74ded0cf-7418-441b-8b19-7ad50c1c53af",
+    "type": "text",
+    "position": {
+      "x": 680,
+      "y": 384,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304623954
+  },
+  {
+    "id": "5e54a434-4f06-4489-babc-3847529324b7",
+    "type": "arrow",
+    "position": {
+      "x": 753,
+      "y": 414,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 299,
+      "y": 141,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304623960
+  },
+  {
+    "id": "acd9d864-6b0e-4db2-a231-e281ea127f2a",
+    "type": "text",
+    "position": {
+      "x": 464,
+      "y": 351,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304623965
+  },
+  {
+    "id": "17a4eaae-f233-4043-9fd2-fc475aece664",
+    "type": "rect",
+    "position": {
+      "x": 138,
+      "y": 439,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 584,
+      "y": 434,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304623989
+  },
+  {
+    "id": "e794c767-30d7-4f94-a1e8-deb26d59822d",
+    "type": "rect",
+    "position": {
+      "x": 764,
+      "y": 141,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 717,
+      "y": 454,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624018
+  },
+  {
+    "id": "f98221ec-a434-4b12-aaa0-f54e6a66594b",
+    "type": "rect",
+    "position": {
+      "x": 610,
+      "y": 237,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 369,
+      "y": 456,
+      "z": 0
+    },
+    "text": "标注 8",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624021
+  },
+  {
+    "id": "8fa07007-b0a1-4e55-8724-948a4bfc157b",
+    "type": "text",
+    "position": {
+      "x": 123,
+      "y": 452,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624025
+  },
+  {
+    "id": "6f8006a1-628c-4b51-9ad8-c8375dde995a",
+    "type": "rect",
+    "position": {
+      "x": 771,
+      "y": 291,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 738,
+      "y": 450,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624028
+  },
+  {
+    "id": "7a5c365e-15de-4f53-a952-f135ca131e79",
+    "type": "rect",
+    "position": {
+      "x": 164,
+      "y": 419,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 605,
+      "y": 102,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624050
+  },
+  {
+    "id": "d6dc2c43-3267-4c17-bde4-2dd0632f7eea",
+    "type": "arrow",
+    "position": {
+      "x": 466,
+      "y": 275,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 348,
+      "y": 481,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624096
+  },
+  {
+    "id": "5a9d3d4b-6179-4754-b578-502a39e6deee",
+    "type": "arrow",
+    "position": {
+      "x": 701,
+      "y": 339,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 180,
+      "y": 457,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624111
+  },
+  {
+    "id": "c5f49814-0119-4934-8ea3-b971f4c514af",
+    "type": "arrow",
+    "position": {
+      "x": 495,
+      "y": 319,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 175,
+      "y": 135,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624127
+  },
+  {
+    "id": "18bac106-641a-4f79-b559-e47e19fd4abe",
+    "type": "text",
+    "position": {
+      "x": 377,
+      "y": 446,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624143
+  },
+  {
+    "id": "eed6e9f4-c0fb-487e-89da-5d8dbe0805b5",
+    "type": "rect",
+    "position": {
+      "x": 340,
+      "y": 498,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 640,
+      "y": 459,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624157
+  },
+  {
+    "id": "80c9ac25-81c7-4b97-8a1d-440dc0f36ae3",
+    "type": "arrow",
+    "position": {
+      "x": 217,
+      "y": 263,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 630,
+      "y": 483,
+      "z": 0
+    },
+    "text": "标注 9",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624172
+  },
+  {
+    "id": "7dd2fdd4-afe1-4445-999d-553de6a338fa",
+    "type": "rect",
+    "position": {
+      "x": 444,
+      "y": 470,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 102,
+      "y": 138,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624176
+  },
+  {
+    "id": "fd71d1dd-92ca-4a63-94d1-bf296901ab96",
+    "type": "arrow",
+    "position": {
+      "x": 609,
+      "y": 273,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 435,
+      "y": 341,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304624184
+  },
+  {
+    "id": "cce9ce18-dd18-4448-a7c8-9449c08b1832",
+    "type": "arrow",
+    "position": {
+      "x": 406,
+      "y": 259,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 797,
+      "y": 420,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624219
+  },
+  {
+    "id": "66663d01-a379-4eb3-b277-445539372587",
+    "type": "rect",
+    "position": {
+      "x": 217,
+      "y": 190,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 604,
+      "y": 221,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624294
+  },
+  {
+    "id": "4e5e915d-07fc-4969-9477-b36368d53d67",
+    "type": "arrow",
+    "position": {
+      "x": 799,
+      "y": 204,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 729,
+      "y": 354,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624305
+  },
+  {
+    "id": "ddc2a3f1-86ee-4216-9a15-4549c183b483",
+    "type": "rect",
+    "position": {
+      "x": 486,
+      "y": 489,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 422,
+      "y": 458,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624307
+  },
+  {
+    "id": "2ec62fbf-aae4-40cc-8363-57991807bd60",
+    "type": "rect",
+    "position": {
+      "x": 714,
+      "y": 361,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 203,
+      "y": 469,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624311
+  },
+  {
+    "id": "36a0c413-bbbc-4d18-a34c-6f24c091ab81",
+    "type": "text",
+    "position": {
+      "x": 173,
+      "y": 414,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624326
+  },
+  {
+    "id": "3d71d0a2-602f-43c7-b700-ebd98ac58934",
+    "type": "arrow",
+    "position": {
+      "x": 207,
+      "y": 263,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 599,
+      "y": 472,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624341
+  },
+  {
+    "id": "c2f44afc-142f-46d8-97a7-9bf190c7d77d",
+    "type": "rect",
+    "position": {
+      "x": 506,
+      "y": 471,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 175,
+      "y": 122,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304624347
+  },
+  {
+    "id": "1f4735d4-9145-405b-a74c-c7a82a67520a",
+    "type": "rect",
+    "position": {
+      "x": 164,
+      "y": 111,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 238,
+      "y": 342,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624357
+  },
+  {
+    "id": "17af9766-86c4-4acc-85c1-eb265cc4f2c5",
+    "type": "arrow",
+    "position": {
+      "x": 793,
+      "y": 302,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 120,
+      "y": 148,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624372
+  },
+  {
+    "id": "6a448a5c-ac5e-4396-a00a-bcb62da460c4",
+    "type": "rect",
+    "position": {
+      "x": 295,
+      "y": 319,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 671,
+      "y": 190,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624377
+  },
+  {
+    "id": "1e0c95d1-9587-41f9-9c12-805bf144e5a9",
+    "type": "rect",
+    "position": {
+      "x": 101,
+      "y": 395,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 201,
+      "y": 365,
+      "z": 0
+    },
+    "text": "标注 10",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624380
+  },
+  {
+    "id": "50a620b2-034c-4d32-8807-14aaf5cef560",
+    "type": "rect",
+    "position": {
+      "x": 693,
+      "y": 175,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 218,
+      "y": 381,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624450
+  },
+  {
+    "id": "d6fe9f51-a8a3-4e4a-9d32-84269b0086c4",
+    "type": "text",
+    "position": {
+      "x": 157,
+      "y": 489,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624466
+  },
+  {
+    "id": "a699b53c-22e1-4a6e-aab5-37d1dfab38a7",
+    "type": "arrow",
+    "position": {
+      "x": 553,
+      "y": 278,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 791,
+      "y": 148,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304624472
+  },
+  {
+    "id": "8e865c5a-91f1-4a81-b4a1-eae701c6ba88",
+    "type": "rect",
+    "position": {
+      "x": 459,
+      "y": 158,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 535,
+      "y": 273,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624475
+  },
+  {
+    "id": "5cde6339-cdfb-463a-8be6-fb707cf69c87",
+    "type": "arrow",
+    "position": {
+      "x": 671,
+      "y": 169,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 280,
+      "y": 143,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624498
+  },
+  {
+    "id": "30f52817-1163-4e00-a264-be8282d50f64",
+    "type": "text",
+    "position": {
+      "x": 681,
+      "y": 260,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624530
+  },
+  {
+    "id": "ba96d18b-f957-4480-935a-6c8b53e11c56",
+    "type": "rect",
+    "position": {
+      "x": 437,
+      "y": 126,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 283,
+      "y": 437,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624544
+  },
+  {
+    "id": "32129c99-e3cb-4fa9-ad3b-8eeefd7a3bad",
+    "type": "arrow",
+    "position": {
+      "x": 623,
+      "y": 244,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 318,
+      "y": 324,
+      "z": 0
+    },
+    "text": "标注 11",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624546
+  },
+  {
+    "id": "ba35888c-5e58-4e2e-9d50-ba67b7aba83b",
+    "type": "text",
+    "position": {
+      "x": 477,
+      "y": 197,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624553
+  },
+  {
+    "id": "92ad6030-3efc-4150-aeb7-f80d447eb7d5",
+    "type": "arrow",
+    "position": {
+      "x": 272,
+      "y": 458,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 735,
+      "y": 440,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304624555
+  },
+  {
+    "id": "6c3f85ff-f247-489b-906d-5589a16b6bf5",
+    "type": "rect",
+    "position": {
+      "x": 398,
+      "y": 268,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 640,
+      "y": 488,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624560
+  },
+  {
+    "id": "11a6038e-b07f-4072-9d79-77a2575fd36a",
+    "type": "rect",
+    "position": {
+      "x": 561,
+      "y": 260,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 319,
+      "y": 178,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624576
+  },
+  {
+    "id": "917f2f67-0d9a-4774-8a13-f03639c9e9be",
+    "type": "arrow",
+    "position": {
+      "x": 126,
+      "y": 267,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 177,
+      "y": 358,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624623
+  },
+  {
+    "id": "a55c2542-3541-408d-b292-ba9745983b57",
+    "type": "text",
+    "position": {
+      "x": 669,
+      "y": 214,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624637
+  },
+  {
+    "id": "86af899a-9076-4577-8ab1-aaa4e9d5038d",
+    "type": "rect",
+    "position": {
+      "x": 150,
+      "y": 232,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 322,
+      "y": 330,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624673
+  },
+  {
+    "id": "c74d8dbf-9314-4c7e-9294-0e9bd2dd7e06",
+    "type": "text",
+    "position": {
+      "x": 324,
+      "y": 308,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624677
+  },
+  {
+    "id": "d500254b-3065-41c3-889f-8ebdaf04c19a",
+    "type": "rect",
+    "position": {
+      "x": 425,
+      "y": 255,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 244,
+      "y": 153,
+      "z": 0
+    },
+    "text": "标注 12",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624683
+  },
+  {
+    "id": "84df17e0-c6d5-481c-bd08-c0a7a6631007",
+    "type": "arrow",
+    "position": {
+      "x": 483,
+      "y": 444,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 705,
+      "y": 106,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624688
+  },
+  {
+    "id": "e2424ec3-3d22-4f13-8b3b-2d3a67462030",
+    "type": "rect",
+    "position": {
+      "x": 538,
+      "y": 271,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 237,
+      "y": 296,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624732
+  },
+  {
+    "id": "b74d161f-eda9-4309-8809-b1d82a020d23",
+    "type": "arrow",
+    "position": {
+      "x": 514,
+      "y": 148,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 320,
+      "y": 361,
+      "z": 0
+    },
+    "text": "标注 13",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624748
+  },
+  {
+    "id": "90e6cabf-e8ff-4994-8e67-1c9c5ea6dd03",
+    "type": "arrow",
+    "position": {
+      "x": 290,
+      "y": 474,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 205,
+      "y": 361,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304624757
+  },
+  {
+    "id": "7ad66900-2bdb-4515-8da8-1e8907cec5f6",
+    "type": "rect",
+    "position": {
+      "x": 345,
+      "y": 312,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 515,
+      "y": 340,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624760
+  },
+  {
+    "id": "61730f6a-a6dd-4288-951b-340e2109ce74",
+    "type": "arrow",
+    "position": {
+      "x": 598,
+      "y": 178,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 206,
+      "y": 132,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624764
+  },
+  {
+    "id": "5b467381-a5ac-4486-a313-c5bd3c6d0f8e",
+    "type": "rect",
+    "position": {
+      "x": 158,
+      "y": 339,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 164,
+      "y": 265,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624799
+  },
+  {
+    "id": "089ac2d4-3e5d-45f1-ba0b-e1c0e0ef115d",
+    "type": "text",
+    "position": {
+      "x": 458,
+      "y": 208,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624806
+  },
+  {
+    "id": "1e60a2b9-c109-4dbd-9983-79d9c705281f",
+    "type": "arrow",
+    "position": {
+      "x": 269,
+      "y": 319,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 566,
+      "y": 257,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304624857
+  },
+  {
+    "id": "bbf71e36-3e2e-4980-a1bd-517395c6bd6f",
+    "type": "arrow",
+    "position": {
+      "x": 485,
+      "y": 485,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 739,
+      "y": 420,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624873
+  },
+  {
+    "id": "d7ab8a3a-d5f0-4a46-b9c5-63cccdca6da8",
+    "type": "arrow",
+    "position": {
+      "x": 538,
+      "y": 206,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 345,
+      "y": 153,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304624888
+  },
+  {
+    "id": "45569c7e-e0e8-41d8-b917-d92ee3de3e17",
+    "type": "text",
+    "position": {
+      "x": 226,
+      "y": 458,
+      "z": 0
+    },
+    "text": "标注 14",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304624892
+  },
+  {
+    "id": "656dd89f-6da4-4b0d-a772-61bece5bd83d",
+    "type": "text",
+    "position": {
+      "x": 745,
+      "y": 358,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624922
+  },
+  {
+    "id": "6cf386fd-bc6f-41b7-9e6a-7727d9f285dd",
+    "type": "rect",
+    "position": {
+      "x": 523,
+      "y": 193,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 204,
+      "y": 430,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304624927
+  },
+  {
+    "id": "fc006182-b5c3-486e-a216-e64ce22bfdc7",
+    "type": "text",
+    "position": {
+      "x": 532,
+      "y": 492,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304624936
+  },
+  {
+    "id": "c2bf619e-9d86-4025-b8c6-45b4635b9831",
+    "type": "rect",
+    "position": {
+      "x": 524,
+      "y": 252,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 400,
+      "y": 136,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304624939
+  },
+  {
+    "id": "e1a7913f-ff64-48eb-9c22-1f9408ac269a",
+    "type": "text",
+    "position": {
+      "x": 573,
+      "y": 105,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304624948
+  },
+  {
+    "id": "75a52c9a-31d8-4c61-8140-c9b1cb2bcc3b",
+    "type": "arrow",
+    "position": {
+      "x": 524,
+      "y": 175,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 710,
+      "y": 266,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304624998
+  },
+  {
+    "id": "c89371e9-f1d4-4f59-91a9-ff210d41d069",
+    "type": "rect",
+    "position": {
+      "x": 314,
+      "y": 256,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 556,
+      "y": 474,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304625045
+  },
+  {
+    "id": "d43cf36f-c95c-40a1-b53b-966758bd560e",
+    "type": "text",
+    "position": {
+      "x": 323,
+      "y": 405,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304625048
+  },
+  {
+    "id": "911adfcf-af0b-43c1-ad4e-7378ead28218",
+    "type": "rect",
+    "position": {
+      "x": 348,
+      "y": 141,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 495,
+      "y": 361,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304625054
+  },
+  {
+    "id": "a78a97fd-b8b0-489a-a1e6-ac3bcc1037d4",
+    "type": "text",
+    "position": {
+      "x": 717,
+      "y": 226,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304625076
+  },
+  {
+    "id": "5c36d3ad-f7f0-460e-a0b9-d531b10febb9",
+    "type": "arrow",
+    "position": {
+      "x": 132,
+      "y": 325,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 658,
+      "y": 304,
+      "z": 0
+    },
+    "text": "标注 15",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304625079
+  },
+  {
+    "id": "5b0755f1-a252-4cdb-98e1-82a0a8837b7f",
+    "type": "text",
+    "position": {
+      "x": 606,
+      "y": 354,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304625110
+  },
+  {
+    "id": "bbba777a-f665-44ba-a4e9-1449956638d1",
+    "type": "arrow",
+    "position": {
+      "x": 183,
+      "y": 415,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 663,
+      "y": 406,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304625114
+  },
+  {
+    "id": "05fb25b4-c23e-4dc7-90c2-3e72cc86d9d0",
+    "type": "rect",
+    "position": {
+      "x": 651,
+      "y": 214,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 574,
+      "y": 240,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304625123
+  },
+  {
+    "id": "347fb69a-9d45-42d8-a3c1-7a5d3bc0ebb7",
+    "type": "text",
+    "position": {
+      "x": 660,
+      "y": 284,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304625155
+  },
+  {
+    "id": "57659f36-d363-4d78-9dae-3c069b82b589",
+    "type": "text",
+    "position": {
+      "x": 304,
+      "y": 180,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f417c46e-6922-4a5a-b824-4a9501ac1f92",
+    "userName": "User-3",
+    "createdAt": 1780304625186
+  },
+  {
+    "id": "5a658c1d-5488-4597-84ca-9c91ea8f535b",
+    "type": "arrow",
+    "position": {
+      "x": 439,
+      "y": 246,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 784,
+      "y": 435,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "4947a79b-451e-42d1-bc0c-38430b874228",
+    "userName": "User-7",
+    "createdAt": 1780304625192
+  },
+  {
+    "id": "7b2bad92-ad5b-427b-a14a-04c4e858e7ea",
+    "type": "rect",
+    "position": {
+      "x": 750,
+      "y": 104,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 757,
+      "y": 159,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304625216
+  },
+  {
+    "id": "ccfc9bcc-56dd-427c-bf78-6ea72ecc4c82",
+    "type": "text",
+    "position": {
+      "x": 646,
+      "y": 302,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304625232
+  },
+  {
+    "id": "fea44644-7462-46df-ac27-a561c7cc28ce",
+    "type": "rect",
+    "position": {
+      "x": 390,
+      "y": 117,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 509,
+      "y": 345,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e2f37016-40e3-4c23-90a6-b10668ad1f32",
+    "userName": "User-4",
+    "createdAt": 1780304625252
+  },
+  {
+    "id": "8bffebad-b6ee-4529-8dbe-d4024c3c73c2",
+    "type": "text",
+    "position": {
+      "x": 457,
+      "y": 332,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304625258
+  },
+  {
+    "id": "1192c97e-27d8-4dbd-9944-634a5295d49e",
+    "type": "rect",
+    "position": {
+      "x": 188,
+      "y": 251,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 713,
+      "y": 105,
+      "z": 0
+    },
+    "text": "标注 16",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304625278
+  },
+  {
+    "id": "7c58e1cb-aa35-4a1d-9524-a110e34246bb",
+    "type": "text",
+    "position": {
+      "x": 782,
+      "y": 141,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "f15d37f0-9899-48af-be23-47c00f7d3d1a",
+    "userName": "User-2",
+    "createdAt": 1780304625287
+  },
+  {
+    "id": "9c051738-113b-4071-9a34-8cc716ede565",
+    "type": "arrow",
+    "position": {
+      "x": 799,
+      "y": 288,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 217,
+      "y": 407,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304625309
+  },
+  {
+    "id": "435a1d7e-d6cf-4c3a-b61a-b8f0ed672132",
+    "type": "rect",
+    "position": {
+      "x": 767,
+      "y": 460,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 178,
+      "y": 337,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304625326
+  },
+  {
+    "id": "a1a335c8-46d5-4ddd-94ed-54a16fad6196",
+    "type": "rect",
+    "position": {
+      "x": 658,
+      "y": 373,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 387,
+      "y": 376,
+      "z": 0
+    },
+    "text": "标注 17",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304625336
+  },
+  {
+    "id": "bd714d5c-dd39-4d09-af85-0a82ae612e06",
+    "type": "text",
+    "position": {
+      "x": 397,
+      "y": 214,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "9598ee9f-2ae0-4341-bc5e-4364ed9cd0cc",
+    "userName": "User-6",
+    "createdAt": 1780304625403
+  },
+  {
+    "id": "95d73184-bdba-4b63-9834-038e3009fcfd",
+    "type": "rect",
+    "position": {
+      "x": 496,
+      "y": 226,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 337,
+      "y": 140,
+      "z": 0
+    },
+    "text": "标注 18",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304625451
+  },
+  {
+    "id": "90094851-886c-4560-9a15-f971d76d1c9f",
+    "type": "rect",
+    "position": {
+      "x": 262,
+      "y": 190,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 663,
+      "y": 457,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304625479
+  },
+  {
+    "id": "6d1de82e-cda2-4ad2-a434-fa15ccf3846b",
+    "type": "text",
+    "position": {
+      "x": 665,
+      "y": 406,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "e3fda247-e484-4ef4-8779-1d5194fc5620",
+    "userName": "User-5",
+    "createdAt": 1780304625511
+  },
+  {
+    "id": "c5c80556-b01a-4d7c-b2ef-5a444e0b7ba9",
+    "type": "arrow",
+    "position": {
+      "x": 168,
+      "y": 437,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 244,
+      "y": 270,
+      "z": 0
+    },
+    "text": "标注 19",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304625557
+  },
+  {
+    "id": "4d5e02f9-6ccf-4627-8d99-31ae3bc74290",
+    "type": "rect",
+    "position": {
+      "x": 583,
+      "y": 136,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 649,
+      "y": 377,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "d151e258-5cbf-4108-9b60-9e27c63d01dd",
+    "userName": "User-8",
+    "createdAt": 1780304625623
+  },
+  {
+    "id": "f057e128-845a-4a93-9516-7c9878826837",
+    "type": "arrow",
+    "position": {
+      "x": 204,
+      "y": 404,
+      "z": 0
+    },
+    "endPosition": {
+      "x": 478,
+      "y": 248,
+      "z": 0
+    },
+    "text": "标注 20",
+    "color": "#00E5FF",
+    "roomId": "stress-test-room-2",
+    "userId": "71af72d3-dedd-4d4c-8e1b-4c8f7af71303",
+    "userName": "User-1",
+    "createdAt": 1780304625701
+  }
+]

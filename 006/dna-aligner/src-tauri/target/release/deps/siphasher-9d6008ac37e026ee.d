@@ -1,0 +1,11 @@
+D:\AA_code\solo2\006\dna-aligner\src-tauri\target\release\deps\siphasher-9d6008ac37e026ee.d: C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\lib.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\common.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip128.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\../README.md
+
+D:\AA_code\solo2\006\dna-aligner\src-tauri\target\release\deps\libsiphasher-9d6008ac37e026ee.rlib: C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\lib.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\common.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip128.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\../README.md
+
+D:\AA_code\solo2\006\dna-aligner\src-tauri\target\release\deps\libsiphasher-9d6008ac37e026ee.rmeta: C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\lib.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\common.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip128.rs C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\../README.md
+
+C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\lib.rs:
+C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\common.rs:
+C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip.rs:
+C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\sip128.rs:
+C:\Users\xiaok\.cargo\registry\src\mirrors.ustc.edu.cn-38d0e5eb5da2abae\siphasher-1.0.3\src\../README.md:

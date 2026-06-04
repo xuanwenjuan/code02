@@ -1,0 +1,103 @@
+{"timestamp":"2026-06-03T03:14:32.859Z","level":"info","message":"Database loaded from file","data":null}
+{"timestamp":"2026-06-03T03:14:32.894Z","level":"info","message":"Database initialized with enhanced schema","data":null}
+{"timestamp":"2026-06-03T03:14:32.945Z","level":"info","message":"Database ready","data":null}
+{"timestamp":"2026-06-03T03:14:32.948Z","level":"info","message":"WebSocket server listening on port 3002","data":null}
+{"timestamp":"2026-06-03T03:14:32.949Z","level":"info","message":"System ready","data":null}
+{"timestamp":"2026-06-03T03:14:32.950Z","level":"info","message":"RPC server listening on port 9000","data":null}
+{"timestamp":"2026-06-03T03:14:32.950Z","level":"info","message":"HTTP API server listening on port 3001","data":null}
+{"timestamp":"2026-06-03T03:15:04.937Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60027"}}
+{"timestamp":"2026-06-03T03:15:05.004Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60027","hex":"0200000001007b7d","command":"QUERY_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:05.005Z","level":"info","message":"Query temperature","data":{"currentTemp":25}}
+{"timestamp":"2026-06-03T03:15:05.052Z","level":"info","message":"Request stored in database","data":{"id":14,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:05.082Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60027"}}
+{"timestamp":"2026-06-03T03:15:05.133Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60028"}}
+{"timestamp":"2026-06-03T03:15:05.135Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60028","hex":"1400000002007b2274656d7065726174757265223a203130307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:05.136Z","level":"info","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:15:05.157Z","level":"info","message":"Request stored in database","data":{"id":15,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:05.166Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60028"}}
+{"timestamp":"2026-06-03T03:15:05.211Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60029"}}
+{"timestamp":"2026-06-03T03:15:05.215Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60029","hex":"1400000002007b2274656d7065726174757265223a203130307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:05.260Z","level":"info","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:15:05.372Z","level":"info","message":"Request stored in database","data":{"id":16,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:05.478Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60029"}}
+{"timestamp":"2026-06-03T03:15:05.542Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60031"}}
+{"timestamp":"2026-06-03T03:15:05.583Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60031","hex":"1200000002007b2274656d7065726174757265223a20307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:05.585Z","level":"info","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:15:05.822Z","level":"info","message":"Request stored in database","data":{"id":17,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:05.918Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60031"}}
+{"timestamp":"2026-06-03T03:15:05.969Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60032"}}
+{"timestamp":"2026-06-03T03:15:05.970Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60032","hex":"1500000002007b2274656d7065726174757265223a2032352e307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:05.971Z","level":"info","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:15:05.989Z","level":"info","message":"Request stored in database","data":{"id":18,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:06.004Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60032"}}
+{"timestamp":"2026-06-03T03:15:06.053Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60033"}}
+{"timestamp":"2026-06-03T03:15:06.060Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60033","hex":"3e00000002007b2274656d7065726174757265223a203130302c20226e6573746564223a207b2264656570223a207b2276616c7565223a202d496e66696e6974797d7d7d","command":"SET_TEMP","valid":false,"errors":["JSON parse failed: No number after minus sign in JSON at position 51 (line 1 column 52)"]}}
+{"timestamp":"2026-06-03T03:15:06.148Z","level":"info","message":"Request stored in database","data":{"id":19,"anomalyType":"PARSE_ERROR"}}
+{"timestamp":"2026-06-03T03:15:06.158Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60033"}}
+{"timestamp":"2026-06-03T03:15:06.210Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60034"}}
+{"timestamp":"2026-06-03T03:15:06.211Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60034","hex":"1500000002007b2274656d7065726174757065223a2032352e307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:06.213Z","level":"warn","message":"Set temperature failed: invalid payload","data":{"temperatupe":25}}
+{"timestamp":"2026-06-03T03:15:06.227Z","level":"info","message":"Request stored in database","data":{"id":20,"anomalyType":"REJECTED"}}
+{"timestamp":"2026-06-03T03:15:06.234Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60034"}}
+{"timestamp":"2026-06-03T03:15:06.285Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60035"}}
+{"timestamp":"2026-06-03T03:15:06.311Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:60035","hex":"1200000002007b2274656d7065726174757265223a20307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:06.312Z","level":"info","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:15:06.318Z","level":"info","message":"Request stored in database","data":{"id":21,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:06.335Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60035"}}
+{"timestamp":"2026-06-03T03:15:06.381Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56372"}}
+{"timestamp":"2026-06-03T03:15:08.392Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56372"}}
+{"timestamp":"2026-06-03T03:15:08.444Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62539"}}
+{"timestamp":"2026-06-03T03:15:08.445Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62539","hex":"1400000002007b2274656d7065726174757265223a203130307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.446Z","level":"info","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:15:08.455Z","level":"info","message":"Request stored in database","data":{"id":22,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.460Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62539"}}
+{"timestamp":"2026-06-03T03:15:08.511Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62540"}}
+{"timestamp":"2026-06-03T03:15:08.512Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62540","hex":"0200000001007b7d","command":"QUERY_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.513Z","level":"info","message":"Query temperature","data":{"currentTemp":100}}
+{"timestamp":"2026-06-03T03:15:08.526Z","level":"info","message":"Request stored in database","data":{"id":23,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.542Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62540"}}
+{"timestamp":"2026-06-03T03:15:08.591Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62541"}}
+{"timestamp":"2026-06-03T03:15:08.609Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62541","hex":"0200000001007b7d","command":"QUERY_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.611Z","level":"info","message":"Query temperature","data":{"currentTemp":100}}
+{"timestamp":"2026-06-03T03:15:08.619Z","level":"info","message":"Request stored in database","data":{"id":24,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.622Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62541"}}
+{"timestamp":"2026-06-03T03:15:08.675Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62542"}}
+{"timestamp":"2026-06-03T03:15:08.676Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62542","hex":"1200000002007b2274656d7065726174757265223a20307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.678Z","level":"info","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:15:08.691Z","level":"info","message":"Request stored in database","data":{"id":25,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.695Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62542"}}
+{"timestamp":"2026-06-03T03:15:08.745Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62543"}}
+{"timestamp":"2026-06-03T03:15:08.746Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62543","hex":"1200000002007b2274656d7065726174757265223a20307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.747Z","level":"info","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:15:08.755Z","level":"info","message":"Request stored in database","data":{"id":26,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.758Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62543"}}
+{"timestamp":"2026-06-03T03:15:08.810Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62544"}}
+{"timestamp":"2026-06-03T03:15:08.811Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62544","hex":"1500000002007b2274656d7065326174757265223a2032352e307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.813Z","level":"warn","message":"Set temperature failed: invalid payload","data":{"tempe2ature":25}}
+{"timestamp":"2026-06-03T03:15:08.821Z","level":"info","message":"Request stored in database","data":{"id":27,"anomalyType":"REJECTED"}}
+{"timestamp":"2026-06-03T03:15:08.825Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62544"}}
+{"timestamp":"2026-06-03T03:15:08.877Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62545"}}
+{"timestamp":"2026-06-03T03:15:08.878Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62545","hex":"1500000002007b2274656d7065726174757265223a2032352e307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.879Z","level":"info","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:15:08.886Z","level":"info","message":"Request stored in database","data":{"id":28,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.889Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62545"}}
+{"timestamp":"2026-06-03T03:15:08.940Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62546"}}
+{"timestamp":"2026-06-03T03:15:08.942Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62546","hex":"1500000002007b2274656d7065726174757265223a2032352e307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:08.944Z","level":"info","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:15:08.954Z","level":"info","message":"Request stored in database","data":{"id":29,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:08.957Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62546"}}
+{"timestamp":"2026-06-03T03:15:09.008Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62547"}}
+{"timestamp":"2026-06-03T03:15:09.009Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62547","hex":"1500000002007b2274656d7065726174757265223a2032352e307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:09.011Z","level":"info","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:15:09.018Z","level":"info","message":"Request stored in database","data":{"id":30,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:09.021Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62547"}}
+{"timestamp":"2026-06-03T03:15:09.073Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62548"}}
+{"timestamp":"2026-06-03T03:15:09.074Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62548","hex":"1400000002007b2274656d7065726174757265223a203130307d","command":"SET_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:09.076Z","level":"info","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:15:09.082Z","level":"info","message":"Request stored in database","data":{"id":31,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:09.085Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62548"}}
+{"timestamp":"2026-06-03T03:15:09.137Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62549"}}
+{"timestamp":"2026-06-03T03:15:09.139Z","level":"info","message":"Received packet","data":{"client":"::ffff:127.0.0.1:62549","hex":"0200000001007b7d","command":"QUERY_TEMP","valid":true,"errors":[]}}
+{"timestamp":"2026-06-03T03:15:09.140Z","level":"info","message":"Query temperature","data":{"currentTemp":100}}
+{"timestamp":"2026-06-03T03:15:09.144Z","level":"info","message":"Request stored in database","data":{"id":32,"anomalyType":null}}
+{"timestamp":"2026-06-03T03:15:09.146Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62549"}}

@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "28b5fac2-36d3-4e93-bac6-20ac41d26a65",
+      "email": "test@example.com",
+      "passwordHash": "$2a$10$KBuh6nN.1vtlpKEISD7Y2OJnZ9pDkZ0VMCYUu1wIuwPtNS09N1Aha",
+      "createdAt": 1780378325
+    }
+  ],
+  "documents": [
+    {
+      "id": "1ce74e7f-b45c-4e30-9787-49a1d9f1ea9e",
+      "userId": "28b5fac2-36d3-4e93-bac6-20ac41d26a65",
+      "title": "Test Doc",
+      "content": "Hello OPFS!",
+      "version": 1,
+      "createdAt": 1780378907,
+      "updatedAt": 1780378907
+    }
+  ]
+}

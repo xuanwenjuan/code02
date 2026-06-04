@@ -1,0 +1,1306 @@
+{"timestamp":"2026-06-03T03:25:20.885Z","level":"info","message":"Database loaded from file","data":null}
+{"timestamp":"2026-06-03T03:25:20.943Z","level":"info","message":"Database initialized with enhanced schema and performance optimizations","data":null}
+{"timestamp":"2026-06-03T03:25:20.956Z","level":"info","message":"Database ready","data":null}
+{"timestamp":"2026-06-03T03:25:21.389Z","level":"info","message":"Worker pool initialized with 7 workers","data":null}
+{"timestamp":"2026-06-03T03:25:21.392Z","level":"info","message":"WebSocket server listening on port 3002","data":null}
+{"timestamp":"2026-06-03T03:25:21.394Z","level":"info","message":"Worker pool initialized with 7 workers","data":null}
+{"timestamp":"2026-06-03T03:25:21.396Z","level":"info","message":"System ready","data":null}
+{"timestamp":"2026-06-03T03:25:21.397Z","level":"info","message":"RPC server listening on port 9000","data":null}
+{"timestamp":"2026-06-03T03:25:21.398Z","level":"info","message":"HTTP API server listening on port 3001","data":null}
+{"timestamp":"2026-06-03T03:25:37.397Z","level":"error","message":"Failed to get request by id","data":{"error":"no such column: NaN","id":"batch"}}
+{"timestamp":"2026-06-03T03:25:50.326Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58604"}}
+{"timestamp":"2026-06-03T03:25:50.330Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58604"}}
+{"timestamp":"2026-06-03T03:25:50.453Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58605"}}
+{"timestamp":"2026-06-03T03:25:50.455Z","level":"debug","message":"Set temperature","data":{"newTemp":25.5}}
+{"timestamp":"2026-06-03T03:25:50.457Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58605"}}
+{"timestamp":"2026-06-03T03:25:50.550Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58606"}}
+{"timestamp":"2026-06-03T03:25:50.552Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58606"}}
+{"timestamp":"2026-06-03T03:26:06.335Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59506"}}
+{"timestamp":"2026-06-03T03:26:06.339Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59506"}}
+{"timestamp":"2026-06-03T03:26:06.343Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59507"}}
+{"timestamp":"2026-06-03T03:26:06.348Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59507"}}
+{"timestamp":"2026-06-03T03:26:06.350Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59508"}}
+{"timestamp":"2026-06-03T03:26:06.353Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59508"}}
+{"timestamp":"2026-06-03T03:26:06.355Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59509"}}
+{"timestamp":"2026-06-03T03:26:06.360Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:06.363Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59509"}}
+{"timestamp":"2026-06-03T03:26:06.365Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59510"}}
+{"timestamp":"2026-06-03T03:26:06.368Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59510"}}
+{"timestamp":"2026-06-03T03:26:06.370Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59511"}}
+{"timestamp":"2026-06-03T03:26:06.376Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59511"}}
+{"timestamp":"2026-06-03T03:26:06.377Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59512"}}
+{"timestamp":"2026-06-03T03:26:06.379Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59512"}}
+{"timestamp":"2026-06-03T03:26:06.381Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59513"}}
+{"timestamp":"2026-06-03T03:26:06.384Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59513"}}
+{"timestamp":"2026-06-03T03:26:06.386Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59514"}}
+{"timestamp":"2026-06-03T03:26:06.387Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:06.393Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59514"}}
+{"timestamp":"2026-06-03T03:26:06.396Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59515"}}
+{"timestamp":"2026-06-03T03:26:06.399Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59515"}}
+{"timestamp":"2026-06-03T03:26:06.402Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59516"}}
+{"timestamp":"2026-06-03T03:26:06.403Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:06.405Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59516"}}
+{"timestamp":"2026-06-03T03:26:06.408Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59517"}}
+{"timestamp":"2026-06-03T03:26:08.423Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59517"}}
+{"timestamp":"2026-06-03T03:26:08.425Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59909"}}
+{"timestamp":"2026-06-03T03:26:08.426Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59909"}}
+{"timestamp":"2026-06-03T03:26:08.428Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59910"}}
+{"timestamp":"2026-06-03T03:26:08.430Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:08.431Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59910"}}
+{"timestamp":"2026-06-03T03:26:08.433Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59911"}}
+{"timestamp":"2026-06-03T03:26:08.435Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59911"}}
+{"timestamp":"2026-06-03T03:26:08.437Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59913"}}
+{"timestamp":"2026-06-03T03:26:08.438Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59913"}}
+{"timestamp":"2026-06-03T03:26:08.440Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59914"}}
+{"timestamp":"2026-06-03T03:26:10.445Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59914"}}
+{"timestamp":"2026-06-03T03:26:10.449Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54549"}}
+{"timestamp":"2026-06-03T03:26:10.450Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:10.451Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54549"}}
+{"timestamp":"2026-06-03T03:26:10.454Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54550"}}
+{"timestamp":"2026-06-03T03:26:10.476Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54550"}}
+{"timestamp":"2026-06-03T03:26:10.479Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54551"}}
+{"timestamp":"2026-06-03T03:26:10.481Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:10.482Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54551"}}
+{"timestamp":"2026-06-03T03:26:10.485Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54552"}}
+{"timestamp":"2026-06-03T03:26:10.486Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:10.488Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54552"}}
+{"timestamp":"2026-06-03T03:26:10.490Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54553"}}
+{"timestamp":"2026-06-03T03:26:10.507Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:10.509Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54553"}}
+{"timestamp":"2026-06-03T03:26:10.512Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54554"}}
+{"timestamp":"2026-06-03T03:26:10.523Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:10.524Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54554"}}
+{"timestamp":"2026-06-03T03:26:10.526Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54555"}}
+{"timestamp":"2026-06-03T03:26:12.549Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54555"}}
+{"timestamp":"2026-06-03T03:26:12.550Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56881"}}
+{"timestamp":"2026-06-03T03:26:12.562Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:12.565Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56881"}}
+{"timestamp":"2026-06-03T03:26:12.566Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56882"}}
+{"timestamp":"2026-06-03T03:26:12.567Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.570Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56882"}}
+{"timestamp":"2026-06-03T03:26:12.572Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56883"}}
+{"timestamp":"2026-06-03T03:26:12.573Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.575Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56883"}}
+{"timestamp":"2026-06-03T03:26:12.579Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56884"}}
+{"timestamp":"2026-06-03T03:26:12.581Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56884"}}
+{"timestamp":"2026-06-03T03:26:12.583Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56885"}}
+{"timestamp":"2026-06-03T03:26:12.609Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:12.611Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56885"}}
+{"timestamp":"2026-06-03T03:26:12.614Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56886"}}
+{"timestamp":"2026-06-03T03:26:12.616Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56886"}}
+{"timestamp":"2026-06-03T03:26:12.618Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56887"}}
+{"timestamp":"2026-06-03T03:26:12.620Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.622Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56887"}}
+{"timestamp":"2026-06-03T03:26:12.624Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56888"}}
+{"timestamp":"2026-06-03T03:26:12.626Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.628Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56888"}}
+{"timestamp":"2026-06-03T03:26:12.632Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56889"}}
+{"timestamp":"2026-06-03T03:26:12.633Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56889"}}
+{"timestamp":"2026-06-03T03:26:12.635Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56890"}}
+{"timestamp":"2026-06-03T03:26:12.638Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56890"}}
+{"timestamp":"2026-06-03T03:26:12.641Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56891"}}
+{"timestamp":"2026-06-03T03:26:12.645Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56891"}}
+{"timestamp":"2026-06-03T03:26:12.647Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56892"}}
+{"timestamp":"2026-06-03T03:26:12.653Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56892"}}
+{"timestamp":"2026-06-03T03:26:12.657Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56893"}}
+{"timestamp":"2026-06-03T03:26:12.659Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56893"}}
+{"timestamp":"2026-06-03T03:26:12.661Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56894"}}
+{"timestamp":"2026-06-03T03:26:12.663Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:12.665Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56894"}}
+{"timestamp":"2026-06-03T03:26:12.667Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56895"}}
+{"timestamp":"2026-06-03T03:26:12.668Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:12.669Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56895"}}
+{"timestamp":"2026-06-03T03:26:12.671Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56896"}}
+{"timestamp":"2026-06-03T03:26:12.687Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.689Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56896"}}
+{"timestamp":"2026-06-03T03:26:12.691Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56898"}}
+{"timestamp":"2026-06-03T03:26:12.694Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.696Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56898"}}
+{"timestamp":"2026-06-03T03:26:12.698Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56899"}}
+{"timestamp":"2026-06-03T03:26:12.700Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:12.702Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56899"}}
+{"timestamp":"2026-06-03T03:26:12.704Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56900"}}
+{"timestamp":"2026-06-03T03:26:14.710Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56900"}}
+{"timestamp":"2026-06-03T03:26:14.712Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56901"}}
+{"timestamp":"2026-06-03T03:26:14.713Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:14.715Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56901"}}
+{"timestamp":"2026-06-03T03:26:14.717Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56902"}}
+{"timestamp":"2026-06-03T03:26:14.741Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:14.743Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56902"}}
+{"timestamp":"2026-06-03T03:26:14.745Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56903"}}
+{"timestamp":"2026-06-03T03:26:14.757Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56903"}}
+{"timestamp":"2026-06-03T03:26:14.759Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56904"}}
+{"timestamp":"2026-06-03T03:26:14.760Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:14.762Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56904"}}
+{"timestamp":"2026-06-03T03:26:14.764Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56905"}}
+{"timestamp":"2026-06-03T03:26:14.766Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:14.767Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56905"}}
+{"timestamp":"2026-06-03T03:26:14.769Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56906"}}
+{"timestamp":"2026-06-03T03:26:14.773Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56906"}}
+{"timestamp":"2026-06-03T03:26:14.775Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56908"}}
+{"timestamp":"2026-06-03T03:26:14.776Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:14.777Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56908"}}
+{"timestamp":"2026-06-03T03:26:14.779Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56909"}}
+{"timestamp":"2026-06-03T03:26:14.804Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56909"}}
+{"timestamp":"2026-06-03T03:26:14.805Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56910"}}
+{"timestamp":"2026-06-03T03:26:16.818Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56910"}}
+{"timestamp":"2026-06-03T03:26:16.820Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58025"}}
+{"timestamp":"2026-06-03T03:26:16.821Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58025"}}
+{"timestamp":"2026-06-03T03:26:16.823Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58026"}}
+{"timestamp":"2026-06-03T03:26:16.824Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:16.826Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58026"}}
+{"timestamp":"2026-06-03T03:26:16.828Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58027"}}
+{"timestamp":"2026-06-03T03:26:16.830Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:16.831Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58027"}}
+{"timestamp":"2026-06-03T03:26:16.833Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58028"}}
+{"timestamp":"2026-06-03T03:26:16.835Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58028"}}
+{"timestamp":"2026-06-03T03:26:16.837Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:58029"}}
+{"timestamp":"2026-06-03T03:26:18.848Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:58029"}}
+{"timestamp":"2026-06-03T03:26:18.850Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59197"}}
+{"timestamp":"2026-06-03T03:26:18.852Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59197"}}
+{"timestamp":"2026-06-03T03:26:18.854Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59198"}}
+{"timestamp":"2026-06-03T03:26:18.856Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59198"}}
+{"timestamp":"2026-06-03T03:26:18.858Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59199"}}
+{"timestamp":"2026-06-03T03:26:18.880Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:18.881Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59199"}}
+{"timestamp":"2026-06-03T03:26:18.883Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59200"}}
+{"timestamp":"2026-06-03T03:26:18.885Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:18.886Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59200"}}
+{"timestamp":"2026-06-03T03:26:18.888Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59201"}}
+{"timestamp":"2026-06-03T03:26:18.889Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:18.891Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59201"}}
+{"timestamp":"2026-06-03T03:26:18.893Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59202"}}
+{"timestamp":"2026-06-03T03:26:18.894Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59202"}}
+{"timestamp":"2026-06-03T03:26:18.896Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59203"}}
+{"timestamp":"2026-06-03T03:26:18.898Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59203"}}
+{"timestamp":"2026-06-03T03:26:18.900Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59204"}}
+{"timestamp":"2026-06-03T03:26:18.902Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59204"}}
+{"timestamp":"2026-06-03T03:26:18.904Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59205"}}
+{"timestamp":"2026-06-03T03:26:18.926Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:18.927Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59205"}}
+{"timestamp":"2026-06-03T03:26:18.930Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59206"}}
+{"timestamp":"2026-06-03T03:26:18.932Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59206"}}
+{"timestamp":"2026-06-03T03:26:18.941Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59207"}}
+{"timestamp":"2026-06-03T03:26:18.943Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:18.945Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59207"}}
+{"timestamp":"2026-06-03T03:26:18.950Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59208"}}
+{"timestamp":"2026-06-03T03:26:18.953Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59208"}}
+{"timestamp":"2026-06-03T03:26:18.956Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59209"}}
+{"timestamp":"2026-06-03T03:26:18.958Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59209"}}
+{"timestamp":"2026-06-03T03:26:18.960Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59210"}}
+{"timestamp":"2026-06-03T03:26:18.964Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59210"}}
+{"timestamp":"2026-06-03T03:26:18.966Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:59211"}}
+{"timestamp":"2026-06-03T03:26:20.988Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:59211"}}
+{"timestamp":"2026-06-03T03:26:20.989Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62684"}}
+{"timestamp":"2026-06-03T03:26:20.991Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:20.992Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62684"}}
+{"timestamp":"2026-06-03T03:26:21.000Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62685"}}
+{"timestamp":"2026-06-03T03:26:21.033Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:21.037Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62685"}}
+{"timestamp":"2026-06-03T03:26:21.039Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62686"}}
+{"timestamp":"2026-06-03T03:26:21.041Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:21.068Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62686"}}
+{"timestamp":"2026-06-03T03:26:21.076Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62687"}}
+{"timestamp":"2026-06-03T03:26:21.085Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62687"}}
+{"timestamp":"2026-06-03T03:26:21.089Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62688"}}
+{"timestamp":"2026-06-03T03:26:23.086Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62688"}}
+{"timestamp":"2026-06-03T03:26:23.088Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54889"}}
+{"timestamp":"2026-06-03T03:26:23.089Z","level":"debug","message":"Set temperature","data":{"newTemp":1}}
+{"timestamp":"2026-06-03T03:26:23.091Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54889"}}
+{"timestamp":"2026-06-03T03:26:23.093Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54890"}}
+{"timestamp":"2026-06-03T03:26:23.094Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:23.097Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54890"}}
+{"timestamp":"2026-06-03T03:26:23.100Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54892"}}
+{"timestamp":"2026-06-03T03:26:23.101Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:23.104Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54892"}}
+{"timestamp":"2026-06-03T03:26:23.106Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54893"}}
+{"timestamp":"2026-06-03T03:26:23.108Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54893"}}
+{"timestamp":"2026-06-03T03:26:23.110Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54894"}}
+{"timestamp":"2026-06-03T03:26:23.112Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:23.113Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54894"}}
+{"timestamp":"2026-06-03T03:26:23.116Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54895"}}
+{"timestamp":"2026-06-03T03:26:23.117Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54895"}}
+{"timestamp":"2026-06-03T03:26:23.120Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54896"}}
+{"timestamp":"2026-06-03T03:26:23.121Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:23.122Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54896"}}
+{"timestamp":"2026-06-03T03:26:23.124Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54897"}}
+{"timestamp":"2026-06-03T03:26:23.151Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:23.152Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54897"}}
+{"timestamp":"2026-06-03T03:26:23.154Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54898"}}
+{"timestamp":"2026-06-03T03:26:23.155Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:23.157Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54898"}}
+{"timestamp":"2026-06-03T03:26:23.159Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54899"}}
+{"timestamp":"2026-06-03T03:26:23.160Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:23.161Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54899"}}
+{"timestamp":"2026-06-03T03:26:23.166Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:54900"}}
+{"timestamp":"2026-06-03T03:26:25.182Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:54900"}}
+{"timestamp":"2026-06-03T03:26:25.184Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56575"}}
+{"timestamp":"2026-06-03T03:26:25.199Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:25.201Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56575"}}
+{"timestamp":"2026-06-03T03:26:25.203Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56576"}}
+{"timestamp":"2026-06-03T03:26:25.206Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56576"}}
+{"timestamp":"2026-06-03T03:26:25.208Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56577"}}
+{"timestamp":"2026-06-03T03:26:25.231Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.233Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56577"}}
+{"timestamp":"2026-06-03T03:26:25.235Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56578"}}
+{"timestamp":"2026-06-03T03:26:25.237Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.238Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56578"}}
+{"timestamp":"2026-06-03T03:26:25.241Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56579"}}
+{"timestamp":"2026-06-03T03:26:25.242Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:25.243Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56579"}}
+{"timestamp":"2026-06-03T03:26:25.248Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56580"}}
+{"timestamp":"2026-06-03T03:26:25.250Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56580"}}
+{"timestamp":"2026-06-03T03:26:25.253Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56581"}}
+{"timestamp":"2026-06-03T03:26:25.254Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:25.255Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56581"}}
+{"timestamp":"2026-06-03T03:26:25.259Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56582"}}
+{"timestamp":"2026-06-03T03:26:25.279Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:25.280Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56582"}}
+{"timestamp":"2026-06-03T03:26:25.283Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56583"}}
+{"timestamp":"2026-06-03T03:26:25.287Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:25.289Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56583"}}
+{"timestamp":"2026-06-03T03:26:25.291Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56584"}}
+{"timestamp":"2026-06-03T03:26:25.295Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56584"}}
+{"timestamp":"2026-06-03T03:26:25.298Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56585"}}
+{"timestamp":"2026-06-03T03:26:25.309Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.311Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56585"}}
+{"timestamp":"2026-06-03T03:26:25.313Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56586"}}
+{"timestamp":"2026-06-03T03:26:25.315Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56586"}}
+{"timestamp":"2026-06-03T03:26:25.317Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56587"}}
+{"timestamp":"2026-06-03T03:26:25.318Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56587"}}
+{"timestamp":"2026-06-03T03:26:25.320Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56588"}}
+{"timestamp":"2026-06-03T03:26:25.322Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56588"}}
+{"timestamp":"2026-06-03T03:26:25.325Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56589"}}
+{"timestamp":"2026-06-03T03:26:25.326Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.327Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56589"}}
+{"timestamp":"2026-06-03T03:26:25.330Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56590"}}
+{"timestamp":"2026-06-03T03:26:25.355Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:25.356Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56590"}}
+{"timestamp":"2026-06-03T03:26:25.358Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56591"}}
+{"timestamp":"2026-06-03T03:26:25.360Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:25.361Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56591"}}
+{"timestamp":"2026-06-03T03:26:25.363Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56592"}}
+{"timestamp":"2026-06-03T03:26:25.364Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.365Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56592"}}
+{"timestamp":"2026-06-03T03:26:25.367Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56593"}}
+{"timestamp":"2026-06-03T03:26:25.368Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56593"}}
+{"timestamp":"2026-06-03T03:26:25.372Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56594"}}
+{"timestamp":"2026-06-03T03:26:25.373Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:25.374Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56594"}}
+{"timestamp":"2026-06-03T03:26:25.376Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56595"}}
+{"timestamp":"2026-06-03T03:26:25.378Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.379Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56595"}}
+{"timestamp":"2026-06-03T03:26:25.381Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56596"}}
+{"timestamp":"2026-06-03T03:26:25.382Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:25.384Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56596"}}
+{"timestamp":"2026-06-03T03:26:25.388Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56597"}}
+{"timestamp":"2026-06-03T03:26:25.389Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:25.390Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56597"}}
+{"timestamp":"2026-06-03T03:26:25.392Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56598"}}
+{"timestamp":"2026-06-03T03:26:25.393Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56598"}}
+{"timestamp":"2026-06-03T03:26:25.396Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56599"}}
+{"timestamp":"2026-06-03T03:26:27.397Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56599"}}
+{"timestamp":"2026-06-03T03:26:27.399Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62646"}}
+{"timestamp":"2026-06-03T03:26:27.401Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62646"}}
+{"timestamp":"2026-06-03T03:26:27.403Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62647"}}
+{"timestamp":"2026-06-03T03:26:27.404Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:27.406Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62647"}}
+{"timestamp":"2026-06-03T03:26:27.408Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62648"}}
+{"timestamp":"2026-06-03T03:26:27.429Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62648"}}
+{"timestamp":"2026-06-03T03:26:27.431Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62649"}}
+{"timestamp":"2026-06-03T03:26:27.433Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62649"}}
+{"timestamp":"2026-06-03T03:26:27.435Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62650"}}
+{"timestamp":"2026-06-03T03:26:27.460Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:27.462Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62650"}}
+{"timestamp":"2026-06-03T03:26:27.464Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62651"}}
+{"timestamp":"2026-06-03T03:26:27.477Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62651"}}
+{"timestamp":"2026-06-03T03:26:27.479Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62652"}}
+{"timestamp":"2026-06-03T03:26:27.492Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62652"}}
+{"timestamp":"2026-06-03T03:26:27.494Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62653"}}
+{"timestamp":"2026-06-03T03:26:27.510Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:27.511Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62653"}}
+{"timestamp":"2026-06-03T03:26:27.514Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62654"}}
+{"timestamp":"2026-06-03T03:26:27.515Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62654"}}
+{"timestamp":"2026-06-03T03:26:27.517Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62655"}}
+{"timestamp":"2026-06-03T03:26:27.519Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62655"}}
+{"timestamp":"2026-06-03T03:26:27.522Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62656"}}
+{"timestamp":"2026-06-03T03:26:27.524Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:27.525Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62656"}}
+{"timestamp":"2026-06-03T03:26:27.528Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62657"}}
+{"timestamp":"2026-06-03T03:26:27.553Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:27.555Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62657"}}
+{"timestamp":"2026-06-03T03:26:27.558Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62658"}}
+{"timestamp":"2026-06-03T03:26:29.566Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62658"}}
+{"timestamp":"2026-06-03T03:26:29.569Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:55795"}}
+{"timestamp":"2026-06-03T03:26:29.571Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:55795"}}
+{"timestamp":"2026-06-03T03:26:29.573Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:55796"}}
+{"timestamp":"2026-06-03T03:26:29.574Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:29.575Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:55796"}}
+{"timestamp":"2026-06-03T03:26:29.577Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:55797"}}
+{"timestamp":"2026-06-03T03:26:29.598Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:29.599Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:55797"}}
+{"timestamp":"2026-06-03T03:26:29.602Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:55798"}}
+{"timestamp":"2026-06-03T03:26:31.623Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:55798"}}
+{"timestamp":"2026-06-03T03:26:31.625Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63399"}}
+{"timestamp":"2026-06-03T03:26:31.626Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63399"}}
+{"timestamp":"2026-06-03T03:26:31.628Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63400"}}
+{"timestamp":"2026-06-03T03:26:31.629Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63400"}}
+{"timestamp":"2026-06-03T03:26:31.631Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63401"}}
+{"timestamp":"2026-06-03T03:26:31.635Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63401"}}
+{"timestamp":"2026-06-03T03:26:31.637Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63402"}}
+{"timestamp":"2026-06-03T03:26:31.638Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63402"}}
+{"timestamp":"2026-06-03T03:26:31.640Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63403"}}
+{"timestamp":"2026-06-03T03:26:31.641Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.642Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63403"}}
+{"timestamp":"2026-06-03T03:26:31.644Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63404"}}
+{"timestamp":"2026-06-03T03:26:31.645Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63404"}}
+{"timestamp":"2026-06-03T03:26:31.648Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63405"}}
+{"timestamp":"2026-06-03T03:26:31.649Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:31.650Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63405"}}
+{"timestamp":"2026-06-03T03:26:31.653Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63406"}}
+{"timestamp":"2026-06-03T03:26:31.654Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63406"}}
+{"timestamp":"2026-06-03T03:26:31.656Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63407"}}
+{"timestamp":"2026-06-03T03:26:31.671Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:31.672Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63407"}}
+{"timestamp":"2026-06-03T03:26:31.674Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63408"}}
+{"timestamp":"2026-06-03T03:26:31.687Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:31.688Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63408"}}
+{"timestamp":"2026-06-03T03:26:31.690Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63409"}}
+{"timestamp":"2026-06-03T03:26:31.702Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63409"}}
+{"timestamp":"2026-06-03T03:26:31.705Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63410"}}
+{"timestamp":"2026-06-03T03:26:31.706Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:31.707Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63410"}}
+{"timestamp":"2026-06-03T03:26:31.710Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63411"}}
+{"timestamp":"2026-06-03T03:26:31.711Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:31.712Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63411"}}
+{"timestamp":"2026-06-03T03:26:31.714Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63412"}}
+{"timestamp":"2026-06-03T03:26:31.716Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.717Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63412"}}
+{"timestamp":"2026-06-03T03:26:31.720Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63413"}}
+{"timestamp":"2026-06-03T03:26:31.721Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:31.722Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63413"}}
+{"timestamp":"2026-06-03T03:26:31.724Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63414"}}
+{"timestamp":"2026-06-03T03:26:31.725Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:31.726Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63414"}}
+{"timestamp":"2026-06-03T03:26:31.727Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63415"}}
+{"timestamp":"2026-06-03T03:26:31.749Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:31.750Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63415"}}
+{"timestamp":"2026-06-03T03:26:31.752Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63416"}}
+{"timestamp":"2026-06-03T03:26:31.753Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63416"}}
+{"timestamp":"2026-06-03T03:26:31.756Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63417"}}
+{"timestamp":"2026-06-03T03:26:31.757Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.758Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63417"}}
+{"timestamp":"2026-06-03T03:26:31.761Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63418"}}
+{"timestamp":"2026-06-03T03:26:31.781Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63418"}}
+{"timestamp":"2026-06-03T03:26:31.783Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63419"}}
+{"timestamp":"2026-06-03T03:26:31.796Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.798Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63419"}}
+{"timestamp":"2026-06-03T03:26:31.801Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63420"}}
+{"timestamp":"2026-06-03T03:26:31.802Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.804Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63420"}}
+{"timestamp":"2026-06-03T03:26:31.807Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63421"}}
+{"timestamp":"2026-06-03T03:26:31.809Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63421"}}
+{"timestamp":"2026-06-03T03:26:31.813Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63422"}}
+{"timestamp":"2026-06-03T03:26:31.814Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:31.816Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63422"}}
+{"timestamp":"2026-06-03T03:26:31.818Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63423"}}
+{"timestamp":"2026-06-03T03:26:31.842Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.844Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63423"}}
+{"timestamp":"2026-06-03T03:26:31.847Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63424"}}
+{"timestamp":"2026-06-03T03:26:31.849Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63424"}}
+{"timestamp":"2026-06-03T03:26:31.851Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63425"}}
+{"timestamp":"2026-06-03T03:26:31.873Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.874Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63425"}}
+{"timestamp":"2026-06-03T03:26:31.877Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63426"}}
+{"timestamp":"2026-06-03T03:26:31.889Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:31.890Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63426"}}
+{"timestamp":"2026-06-03T03:26:31.892Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63427"}}
+{"timestamp":"2026-06-03T03:26:31.904Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.906Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63427"}}
+{"timestamp":"2026-06-03T03:26:31.909Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63428"}}
+{"timestamp":"2026-06-03T03:26:31.920Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:31.924Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63428"}}
+{"timestamp":"2026-06-03T03:26:31.925Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63429"}}
+{"timestamp":"2026-06-03T03:26:31.954Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:31.955Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63429"}}
+{"timestamp":"2026-06-03T03:26:31.958Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63430"}}
+{"timestamp":"2026-06-03T03:26:31.958Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:31.959Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63430"}}
+{"timestamp":"2026-06-03T03:26:31.961Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63431"}}
+{"timestamp":"2026-06-03T03:26:31.982Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63431"}}
+{"timestamp":"2026-06-03T03:26:31.985Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63432"}}
+{"timestamp":"2026-06-03T03:26:31.998Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63432"}}
+{"timestamp":"2026-06-03T03:26:32.000Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63433"}}
+{"timestamp":"2026-06-03T03:26:32.015Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63433"}}
+{"timestamp":"2026-06-03T03:26:32.017Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63434"}}
+{"timestamp":"2026-06-03T03:26:32.019Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:32.020Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63434"}}
+{"timestamp":"2026-06-03T03:26:32.022Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63435"}}
+{"timestamp":"2026-06-03T03:26:32.024Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63435"}}
+{"timestamp":"2026-06-03T03:26:32.026Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63436"}}
+{"timestamp":"2026-06-03T03:26:32.028Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:32.031Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63436"}}
+{"timestamp":"2026-06-03T03:26:32.034Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63437"}}
+{"timestamp":"2026-06-03T03:26:32.036Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:32.037Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63437"}}
+{"timestamp":"2026-06-03T03:26:32.039Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63438"}}
+{"timestamp":"2026-06-03T03:26:32.060Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63438"}}
+{"timestamp":"2026-06-03T03:26:32.063Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63439"}}
+{"timestamp":"2026-06-03T03:26:32.064Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:32.066Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63439"}}
+{"timestamp":"2026-06-03T03:26:32.068Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63440"}}
+{"timestamp":"2026-06-03T03:26:32.091Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63440"}}
+{"timestamp":"2026-06-03T03:26:32.094Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63441"}}
+{"timestamp":"2026-06-03T03:26:34.097Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63441"}}
+{"timestamp":"2026-06-03T03:26:34.099Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51927"}}
+{"timestamp":"2026-06-03T03:26:34.115Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51927"}}
+{"timestamp":"2026-06-03T03:26:34.117Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51928"}}
+{"timestamp":"2026-06-03T03:26:34.118Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.119Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51928"}}
+{"timestamp":"2026-06-03T03:26:34.121Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51929"}}
+{"timestamp":"2026-06-03T03:26:34.144Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.146Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51929"}}
+{"timestamp":"2026-06-03T03:26:34.148Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51930"}}
+{"timestamp":"2026-06-03T03:26:34.159Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.161Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51930"}}
+{"timestamp":"2026-06-03T03:26:34.163Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51931"}}
+{"timestamp":"2026-06-03T03:26:34.175Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:34.176Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51931"}}
+{"timestamp":"2026-06-03T03:26:34.179Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51932"}}
+{"timestamp":"2026-06-03T03:26:34.193Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51932"}}
+{"timestamp":"2026-06-03T03:26:34.195Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51933"}}
+{"timestamp":"2026-06-03T03:26:34.207Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.208Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51933"}}
+{"timestamp":"2026-06-03T03:26:34.210Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51934"}}
+{"timestamp":"2026-06-03T03:26:34.221Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:34.222Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51934"}}
+{"timestamp":"2026-06-03T03:26:34.224Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51935"}}
+{"timestamp":"2026-06-03T03:26:34.237Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:34.238Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51935"}}
+{"timestamp":"2026-06-03T03:26:34.240Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51937"}}
+{"timestamp":"2026-06-03T03:26:34.241Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51937"}}
+{"timestamp":"2026-06-03T03:26:34.243Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51938"}}
+{"timestamp":"2026-06-03T03:26:34.245Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.246Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51938"}}
+{"timestamp":"2026-06-03T03:26:34.248Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51939"}}
+{"timestamp":"2026-06-03T03:26:34.249Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51939"}}
+{"timestamp":"2026-06-03T03:26:34.251Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51940"}}
+{"timestamp":"2026-06-03T03:26:34.253Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:34.254Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51940"}}
+{"timestamp":"2026-06-03T03:26:34.256Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51941"}}
+{"timestamp":"2026-06-03T03:26:34.257Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51941"}}
+{"timestamp":"2026-06-03T03:26:34.259Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51942"}}
+{"timestamp":"2026-06-03T03:26:34.285Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51942"}}
+{"timestamp":"2026-06-03T03:26:34.287Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51944"}}
+{"timestamp":"2026-06-03T03:26:34.288Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.288Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51944"}}
+{"timestamp":"2026-06-03T03:26:34.290Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51945"}}
+{"timestamp":"2026-06-03T03:26:34.316Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:34.317Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51945"}}
+{"timestamp":"2026-06-03T03:26:34.319Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51946"}}
+{"timestamp":"2026-06-03T03:26:34.320Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:34.320Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51946"}}
+{"timestamp":"2026-06-03T03:26:34.324Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51947"}}
+{"timestamp":"2026-06-03T03:26:34.325Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:34.326Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51947"}}
+{"timestamp":"2026-06-03T03:26:34.328Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:51948"}}
+{"timestamp":"2026-06-03T03:26:36.363Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:51948"}}
+{"timestamp":"2026-06-03T03:26:36.369Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62336"}}
+{"timestamp":"2026-06-03T03:26:36.394Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62336"}}
+{"timestamp":"2026-06-03T03:26:36.396Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62337"}}
+{"timestamp":"2026-06-03T03:26:36.397Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62337"}}
+{"timestamp":"2026-06-03T03:26:36.404Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62338"}}
+{"timestamp":"2026-06-03T03:26:36.406Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62338"}}
+{"timestamp":"2026-06-03T03:26:36.408Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62339"}}
+{"timestamp":"2026-06-03T03:26:36.438Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62339"}}
+{"timestamp":"2026-06-03T03:26:36.441Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62340"}}
+{"timestamp":"2026-06-03T03:26:36.443Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62340"}}
+{"timestamp":"2026-06-03T03:26:36.445Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62341"}}
+{"timestamp":"2026-06-03T03:26:36.452Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62341"}}
+{"timestamp":"2026-06-03T03:26:36.457Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62342"}}
+{"timestamp":"2026-06-03T03:26:36.458Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62342"}}
+{"timestamp":"2026-06-03T03:26:36.461Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62343"}}
+{"timestamp":"2026-06-03T03:26:36.464Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62343"}}
+{"timestamp":"2026-06-03T03:26:36.467Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62344"}}
+{"timestamp":"2026-06-03T03:26:38.467Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62344"}}
+{"timestamp":"2026-06-03T03:26:38.469Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64727"}}
+{"timestamp":"2026-06-03T03:26:38.470Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.471Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64727"}}
+{"timestamp":"2026-06-03T03:26:38.473Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64728"}}
+{"timestamp":"2026-06-03T03:26:38.499Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.500Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64728"}}
+{"timestamp":"2026-06-03T03:26:38.502Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64729"}}
+{"timestamp":"2026-06-03T03:26:38.515Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64729"}}
+{"timestamp":"2026-06-03T03:26:38.517Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64730"}}
+{"timestamp":"2026-06-03T03:26:38.529Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.531Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64730"}}
+{"timestamp":"2026-06-03T03:26:38.532Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64731"}}
+{"timestamp":"2026-06-03T03:26:38.533Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64731"}}
+{"timestamp":"2026-06-03T03:26:38.536Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64732"}}
+{"timestamp":"2026-06-03T03:26:38.537Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.538Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64732"}}
+{"timestamp":"2026-06-03T03:26:38.541Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64733"}}
+{"timestamp":"2026-06-03T03:26:38.564Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64733"}}
+{"timestamp":"2026-06-03T03:26:38.566Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64734"}}
+{"timestamp":"2026-06-03T03:26:38.590Z","level":"debug","message":"Set temperature","data":{"newTemp":3.1415926535}}
+{"timestamp":"2026-06-03T03:26:38.592Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64734"}}
+{"timestamp":"2026-06-03T03:26:38.595Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64735"}}
+{"timestamp":"2026-06-03T03:26:38.597Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64735"}}
+{"timestamp":"2026-06-03T03:26:38.598Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64736"}}
+{"timestamp":"2026-06-03T03:26:38.600Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.601Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64736"}}
+{"timestamp":"2026-06-03T03:26:38.604Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64737"}}
+{"timestamp":"2026-06-03T03:26:38.606Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64737"}}
+{"timestamp":"2026-06-03T03:26:38.609Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64738"}}
+{"timestamp":"2026-06-03T03:26:38.611Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.613Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64738"}}
+{"timestamp":"2026-06-03T03:26:38.615Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64739"}}
+{"timestamp":"2026-06-03T03:26:38.617Z","level":"debug","message":"Set temperature","data":{"newTemp":-1}}
+{"timestamp":"2026-06-03T03:26:38.619Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64739"}}
+{"timestamp":"2026-06-03T03:26:38.623Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64740"}}
+{"timestamp":"2026-06-03T03:26:38.625Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.627Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64740"}}
+{"timestamp":"2026-06-03T03:26:38.632Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57332"}}
+{"timestamp":"2026-06-03T03:26:38.634Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.635Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57332"}}
+{"timestamp":"2026-06-03T03:26:38.638Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57333"}}
+{"timestamp":"2026-06-03T03:26:38.639Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.640Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57333"}}
+{"timestamp":"2026-06-03T03:26:38.642Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57334"}}
+{"timestamp":"2026-06-03T03:26:38.653Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.655Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57334"}}
+{"timestamp":"2026-06-03T03:26:38.657Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57335"}}
+{"timestamp":"2026-06-03T03:26:38.658Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.665Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57335"}}
+{"timestamp":"2026-06-03T03:26:38.666Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57336"}}
+{"timestamp":"2026-06-03T03:26:38.669Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.670Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57336"}}
+{"timestamp":"2026-06-03T03:26:38.672Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57338"}}
+{"timestamp":"2026-06-03T03:26:38.683Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.684Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57338"}}
+{"timestamp":"2026-06-03T03:26:38.687Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57339"}}
+{"timestamp":"2026-06-03T03:26:38.689Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.691Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57339"}}
+{"timestamp":"2026-06-03T03:26:38.693Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57340"}}
+{"timestamp":"2026-06-03T03:26:38.696Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57340"}}
+{"timestamp":"2026-06-03T03:26:38.698Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57341"}}
+{"timestamp":"2026-06-03T03:26:38.700Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.701Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57341"}}
+{"timestamp":"2026-06-03T03:26:38.703Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57342"}}
+{"timestamp":"2026-06-03T03:26:38.705Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.706Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57342"}}
+{"timestamp":"2026-06-03T03:26:38.708Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57343"}}
+{"timestamp":"2026-06-03T03:26:38.709Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.711Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57343"}}
+{"timestamp":"2026-06-03T03:26:38.714Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57344"}}
+{"timestamp":"2026-06-03T03:26:38.715Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.716Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57344"}}
+{"timestamp":"2026-06-03T03:26:38.719Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57345"}}
+{"timestamp":"2026-06-03T03:26:38.720Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.722Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57345"}}
+{"timestamp":"2026-06-03T03:26:38.724Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57346"}}
+{"timestamp":"2026-06-03T03:26:38.725Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.726Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57346"}}
+{"timestamp":"2026-06-03T03:26:38.730Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57347"}}
+{"timestamp":"2026-06-03T03:26:38.732Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.733Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57347"}}
+{"timestamp":"2026-06-03T03:26:38.735Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57348"}}
+{"timestamp":"2026-06-03T03:26:38.736Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57348"}}
+{"timestamp":"2026-06-03T03:26:38.738Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57349"}}
+{"timestamp":"2026-06-03T03:26:38.765Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57349"}}
+{"timestamp":"2026-06-03T03:26:38.766Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57350"}}
+{"timestamp":"2026-06-03T03:26:38.767Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.769Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57350"}}
+{"timestamp":"2026-06-03T03:26:38.771Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57351"}}
+{"timestamp":"2026-06-03T03:26:38.773Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.774Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57351"}}
+{"timestamp":"2026-06-03T03:26:38.776Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57352"}}
+{"timestamp":"2026-06-03T03:26:38.777Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.779Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57352"}}
+{"timestamp":"2026-06-03T03:26:38.781Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57353"}}
+{"timestamp":"2026-06-03T03:26:38.783Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57353"}}
+{"timestamp":"2026-06-03T03:26:38.785Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57354"}}
+{"timestamp":"2026-06-03T03:26:38.787Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57354"}}
+{"timestamp":"2026-06-03T03:26:38.789Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57355"}}
+{"timestamp":"2026-06-03T03:26:38.792Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57355"}}
+{"timestamp":"2026-06-03T03:26:38.794Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57356"}}
+{"timestamp":"2026-06-03T03:26:38.797Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57356"}}
+{"timestamp":"2026-06-03T03:26:38.798Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57357"}}
+{"timestamp":"2026-06-03T03:26:38.799Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:38.800Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57357"}}
+{"timestamp":"2026-06-03T03:26:38.803Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57358"}}
+{"timestamp":"2026-06-03T03:26:38.804Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57358"}}
+{"timestamp":"2026-06-03T03:26:38.807Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57359"}}
+{"timestamp":"2026-06-03T03:26:38.808Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.809Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57359"}}
+{"timestamp":"2026-06-03T03:26:38.811Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57360"}}
+{"timestamp":"2026-06-03T03:26:38.813Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57360"}}
+{"timestamp":"2026-06-03T03:26:38.815Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57361"}}
+{"timestamp":"2026-06-03T03:26:38.817Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57361"}}
+{"timestamp":"2026-06-03T03:26:38.819Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57362"}}
+{"timestamp":"2026-06-03T03:26:38.836Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:38.838Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57362"}}
+{"timestamp":"2026-06-03T03:26:38.840Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57363"}}
+{"timestamp":"2026-06-03T03:26:38.842Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57363"}}
+{"timestamp":"2026-06-03T03:26:38.844Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57364"}}
+{"timestamp":"2026-06-03T03:26:38.846Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57364"}}
+{"timestamp":"2026-06-03T03:26:38.849Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57365"}}
+{"timestamp":"2026-06-03T03:26:38.850Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57365"}}
+{"timestamp":"2026-06-03T03:26:38.853Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57366"}}
+{"timestamp":"2026-06-03T03:26:38.855Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57366"}}
+{"timestamp":"2026-06-03T03:26:38.857Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57367"}}
+{"timestamp":"2026-06-03T03:26:38.864Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.866Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57367"}}
+{"timestamp":"2026-06-03T03:26:38.868Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57368"}}
+{"timestamp":"2026-06-03T03:26:38.869Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:38.870Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57368"}}
+{"timestamp":"2026-06-03T03:26:38.872Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:57369"}}
+{"timestamp":"2026-06-03T03:26:40.881Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:57369"}}
+{"timestamp":"2026-06-03T03:26:40.883Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63611"}}
+{"timestamp":"2026-06-03T03:26:40.885Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:40.886Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63611"}}
+{"timestamp":"2026-06-03T03:26:40.888Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63612"}}
+{"timestamp":"2026-06-03T03:26:40.890Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:40.891Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63612"}}
+{"timestamp":"2026-06-03T03:26:40.893Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63613"}}
+{"timestamp":"2026-06-03T03:26:40.912Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:40.915Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63613"}}
+{"timestamp":"2026-06-03T03:26:40.917Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63614"}}
+{"timestamp":"2026-06-03T03:26:40.918Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:40.920Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63614"}}
+{"timestamp":"2026-06-03T03:26:40.922Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63615"}}
+{"timestamp":"2026-06-03T03:26:40.924Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63615"}}
+{"timestamp":"2026-06-03T03:26:40.927Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63616"}}
+{"timestamp":"2026-06-03T03:26:40.929Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63616"}}
+{"timestamp":"2026-06-03T03:26:40.932Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63617"}}
+{"timestamp":"2026-06-03T03:26:40.934Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:40.936Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63617"}}
+{"timestamp":"2026-06-03T03:26:40.939Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63618"}}
+{"timestamp":"2026-06-03T03:26:40.941Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:40.943Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63618"}}
+{"timestamp":"2026-06-03T03:26:40.946Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63619"}}
+{"timestamp":"2026-06-03T03:26:42.956Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63619"}}
+{"timestamp":"2026-06-03T03:26:42.959Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52942"}}
+{"timestamp":"2026-06-03T03:26:42.961Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:42.963Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52942"}}
+{"timestamp":"2026-06-03T03:26:42.966Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52943"}}
+{"timestamp":"2026-06-03T03:26:42.968Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52943"}}
+{"timestamp":"2026-06-03T03:26:42.970Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52944"}}
+{"timestamp":"2026-06-03T03:26:42.972Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:42.974Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52944"}}
+{"timestamp":"2026-06-03T03:26:42.976Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52945"}}
+{"timestamp":"2026-06-03T03:26:43.003Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52945"}}
+{"timestamp":"2026-06-03T03:26:43.006Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62240"}}
+{"timestamp":"2026-06-03T03:26:43.019Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.021Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62240"}}
+{"timestamp":"2026-06-03T03:26:43.023Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62241"}}
+{"timestamp":"2026-06-03T03:26:43.035Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.037Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62241"}}
+{"timestamp":"2026-06-03T03:26:43.039Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62242"}}
+{"timestamp":"2026-06-03T03:26:43.066Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62242"}}
+{"timestamp":"2026-06-03T03:26:43.069Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62243"}}
+{"timestamp":"2026-06-03T03:26:43.071Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.073Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62243"}}
+{"timestamp":"2026-06-03T03:26:43.076Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62244"}}
+{"timestamp":"2026-06-03T03:26:43.077Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:43.079Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62244"}}
+{"timestamp":"2026-06-03T03:26:43.081Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62245"}}
+{"timestamp":"2026-06-03T03:26:43.082Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.084Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62245"}}
+{"timestamp":"2026-06-03T03:26:43.086Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62246"}}
+{"timestamp":"2026-06-03T03:26:43.112Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.114Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62246"}}
+{"timestamp":"2026-06-03T03:26:43.116Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62247"}}
+{"timestamp":"2026-06-03T03:26:43.134Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:43.136Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62247"}}
+{"timestamp":"2026-06-03T03:26:43.141Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62248"}}
+{"timestamp":"2026-06-03T03:26:43.144Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62248"}}
+{"timestamp":"2026-06-03T03:26:43.149Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62249"}}
+{"timestamp":"2026-06-03T03:26:43.151Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.153Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62249"}}
+{"timestamp":"2026-06-03T03:26:43.155Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62250"}}
+{"timestamp":"2026-06-03T03:26:43.156Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62250"}}
+{"timestamp":"2026-06-03T03:26:43.159Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62251"}}
+{"timestamp":"2026-06-03T03:26:43.160Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.160Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62251"}}
+{"timestamp":"2026-06-03T03:26:43.163Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62252"}}
+{"timestamp":"2026-06-03T03:26:43.165Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.167Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62252"}}
+{"timestamp":"2026-06-03T03:26:43.170Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62253"}}
+{"timestamp":"2026-06-03T03:26:43.190Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62253"}}
+{"timestamp":"2026-06-03T03:26:43.192Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62254"}}
+{"timestamp":"2026-06-03T03:26:43.194Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62254"}}
+{"timestamp":"2026-06-03T03:26:43.196Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62255"}}
+{"timestamp":"2026-06-03T03:26:43.198Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:43.199Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62255"}}
+{"timestamp":"2026-06-03T03:26:43.201Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62256"}}
+{"timestamp":"2026-06-03T03:26:43.221Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:43.223Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62256"}}
+{"timestamp":"2026-06-03T03:26:43.225Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62257"}}
+{"timestamp":"2026-06-03T03:26:43.227Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.234Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62257"}}
+{"timestamp":"2026-06-03T03:26:43.236Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62258"}}
+{"timestamp":"2026-06-03T03:26:43.237Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62258"}}
+{"timestamp":"2026-06-03T03:26:43.239Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62259"}}
+{"timestamp":"2026-06-03T03:26:43.240Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.241Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62259"}}
+{"timestamp":"2026-06-03T03:26:43.243Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62260"}}
+{"timestamp":"2026-06-03T03:26:43.244Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62260"}}
+{"timestamp":"2026-06-03T03:26:43.247Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62261"}}
+{"timestamp":"2026-06-03T03:26:43.249Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62261"}}
+{"timestamp":"2026-06-03T03:26:43.251Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62262"}}
+{"timestamp":"2026-06-03T03:26:43.252Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.254Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62262"}}
+{"timestamp":"2026-06-03T03:26:43.256Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62263"}}
+{"timestamp":"2026-06-03T03:26:43.257Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.258Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62263"}}
+{"timestamp":"2026-06-03T03:26:43.260Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62264"}}
+{"timestamp":"2026-06-03T03:26:43.260Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.262Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62264"}}
+{"timestamp":"2026-06-03T03:26:43.264Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62265"}}
+{"timestamp":"2026-06-03T03:26:43.265Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.266Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62265"}}
+{"timestamp":"2026-06-03T03:26:43.268Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62266"}}
+{"timestamp":"2026-06-03T03:26:43.269Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.270Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62266"}}
+{"timestamp":"2026-06-03T03:26:43.272Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62267"}}
+{"timestamp":"2026-06-03T03:26:43.298Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62267"}}
+{"timestamp":"2026-06-03T03:26:43.301Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62268"}}
+{"timestamp":"2026-06-03T03:26:43.314Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62268"}}
+{"timestamp":"2026-06-03T03:26:43.316Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62269"}}
+{"timestamp":"2026-06-03T03:26:43.317Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.318Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62269"}}
+{"timestamp":"2026-06-03T03:26:43.321Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62270"}}
+{"timestamp":"2026-06-03T03:26:43.323Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:43.325Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62270"}}
+{"timestamp":"2026-06-03T03:26:43.327Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62271"}}
+{"timestamp":"2026-06-03T03:26:43.334Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.335Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62271"}}
+{"timestamp":"2026-06-03T03:26:43.338Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62272"}}
+{"timestamp":"2026-06-03T03:26:43.363Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.365Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62272"}}
+{"timestamp":"2026-06-03T03:26:43.368Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62273"}}
+{"timestamp":"2026-06-03T03:26:43.393Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.396Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62273"}}
+{"timestamp":"2026-06-03T03:26:43.398Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62274"}}
+{"timestamp":"2026-06-03T03:26:43.413Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62274"}}
+{"timestamp":"2026-06-03T03:26:43.415Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62275"}}
+{"timestamp":"2026-06-03T03:26:43.427Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.430Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62275"}}
+{"timestamp":"2026-06-03T03:26:43.433Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62276"}}
+{"timestamp":"2026-06-03T03:26:43.459Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.462Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62276"}}
+{"timestamp":"2026-06-03T03:26:43.464Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62277"}}
+{"timestamp":"2026-06-03T03:26:43.490Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62277"}}
+{"timestamp":"2026-06-03T03:26:43.494Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62278"}}
+{"timestamp":"2026-06-03T03:26:43.496Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.497Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62278"}}
+{"timestamp":"2026-06-03T03:26:43.500Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62279"}}
+{"timestamp":"2026-06-03T03:26:43.520Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62279"}}
+{"timestamp":"2026-06-03T03:26:43.522Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62280"}}
+{"timestamp":"2026-06-03T03:26:43.525Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.526Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62280"}}
+{"timestamp":"2026-06-03T03:26:43.529Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62281"}}
+{"timestamp":"2026-06-03T03:26:43.536Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.537Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62281"}}
+{"timestamp":"2026-06-03T03:26:43.540Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62282"}}
+{"timestamp":"2026-06-03T03:26:43.543Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.545Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62282"}}
+{"timestamp":"2026-06-03T03:26:43.547Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62283"}}
+{"timestamp":"2026-06-03T03:26:43.549Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.551Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62283"}}
+{"timestamp":"2026-06-03T03:26:43.554Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62284"}}
+{"timestamp":"2026-06-03T03:26:43.557Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62284"}}
+{"timestamp":"2026-06-03T03:26:43.560Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62285"}}
+{"timestamp":"2026-06-03T03:26:43.562Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62285"}}
+{"timestamp":"2026-06-03T03:26:43.564Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62286"}}
+{"timestamp":"2026-06-03T03:26:43.583Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:43.586Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62286"}}
+{"timestamp":"2026-06-03T03:26:43.588Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62287"}}
+{"timestamp":"2026-06-03T03:26:43.589Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:43.591Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62287"}}
+{"timestamp":"2026-06-03T03:26:43.593Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62288"}}
+{"timestamp":"2026-06-03T03:26:43.613Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:43.616Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62288"}}
+{"timestamp":"2026-06-03T03:26:43.618Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62289"}}
+{"timestamp":"2026-06-03T03:26:43.622Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62289"}}
+{"timestamp":"2026-06-03T03:26:43.624Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62290"}}
+{"timestamp":"2026-06-03T03:26:45.631Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62290"}}
+{"timestamp":"2026-06-03T03:26:45.632Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:56615"}}
+{"timestamp":"2026-06-03T03:26:47.642Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:56615"}}
+{"timestamp":"2026-06-03T03:26:47.644Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64599"}}
+{"timestamp":"2026-06-03T03:26:47.646Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64599"}}
+{"timestamp":"2026-06-03T03:26:47.649Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64600"}}
+{"timestamp":"2026-06-03T03:26:47.651Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.653Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64600"}}
+{"timestamp":"2026-06-03T03:26:47.654Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64602"}}
+{"timestamp":"2026-06-03T03:26:47.655Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:47.656Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64602"}}
+{"timestamp":"2026-06-03T03:26:47.660Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64603"}}
+{"timestamp":"2026-06-03T03:26:47.661Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:47.662Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64603"}}
+{"timestamp":"2026-06-03T03:26:47.665Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64604"}}
+{"timestamp":"2026-06-03T03:26:47.666Z","level":"debug","message":"Set temperature","data":{"newTemp":-999999999}}
+{"timestamp":"2026-06-03T03:26:47.668Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64604"}}
+{"timestamp":"2026-06-03T03:26:47.670Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64605"}}
+{"timestamp":"2026-06-03T03:26:47.671Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.672Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64605"}}
+{"timestamp":"2026-06-03T03:26:47.674Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64606"}}
+{"timestamp":"2026-06-03T03:26:47.676Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.677Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64606"}}
+{"timestamp":"2026-06-03T03:26:47.679Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64607"}}
+{"timestamp":"2026-06-03T03:26:47.685Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.687Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64607"}}
+{"timestamp":"2026-06-03T03:26:47.691Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64608"}}
+{"timestamp":"2026-06-03T03:26:47.693Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:47.693Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64608"}}
+{"timestamp":"2026-06-03T03:26:47.696Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:64609"}}
+{"timestamp":"2026-06-03T03:26:47.721Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.722Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:64609"}}
+{"timestamp":"2026-06-03T03:26:47.724Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50742"}}
+{"timestamp":"2026-06-03T03:26:47.726Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50742"}}
+{"timestamp":"2026-06-03T03:26:47.729Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50743"}}
+{"timestamp":"2026-06-03T03:26:47.730Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50743"}}
+{"timestamp":"2026-06-03T03:26:47.732Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50744"}}
+{"timestamp":"2026-06-03T03:26:47.734Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.735Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50744"}}
+{"timestamp":"2026-06-03T03:26:47.737Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50745"}}
+{"timestamp":"2026-06-03T03:26:47.739Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50745"}}
+{"timestamp":"2026-06-03T03:26:47.741Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50746"}}
+{"timestamp":"2026-06-03T03:26:47.742Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:47.743Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50746"}}
+{"timestamp":"2026-06-03T03:26:47.747Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50747"}}
+{"timestamp":"2026-06-03T03:26:47.750Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50747"}}
+{"timestamp":"2026-06-03T03:26:47.753Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50748"}}
+{"timestamp":"2026-06-03T03:26:47.755Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.756Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50748"}}
+{"timestamp":"2026-06-03T03:26:47.758Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50749"}}
+{"timestamp":"2026-06-03T03:26:47.791Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50749"}}
+{"timestamp":"2026-06-03T03:26:47.793Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50750"}}
+{"timestamp":"2026-06-03T03:26:47.795Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.797Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50750"}}
+{"timestamp":"2026-06-03T03:26:47.800Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50751"}}
+{"timestamp":"2026-06-03T03:26:47.801Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:47.802Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50751"}}
+{"timestamp":"2026-06-03T03:26:47.804Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50752"}}
+{"timestamp":"2026-06-03T03:26:49.812Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50752"}}
+{"timestamp":"2026-06-03T03:26:49.813Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50754"}}
+{"timestamp":"2026-06-03T03:26:49.814Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:49.815Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50754"}}
+{"timestamp":"2026-06-03T03:26:49.817Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50755"}}
+{"timestamp":"2026-06-03T03:26:49.818Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:49.819Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50755"}}
+{"timestamp":"2026-06-03T03:26:49.820Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50756"}}
+{"timestamp":"2026-06-03T03:26:49.822Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50756"}}
+{"timestamp":"2026-06-03T03:26:49.824Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50757"}}
+{"timestamp":"2026-06-03T03:26:49.825Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50757"}}
+{"timestamp":"2026-06-03T03:26:49.830Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50758"}}
+{"timestamp":"2026-06-03T03:26:49.831Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:49.832Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50758"}}
+{"timestamp":"2026-06-03T03:26:49.834Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50759"}}
+{"timestamp":"2026-06-03T03:26:49.835Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:49.836Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50759"}}
+{"timestamp":"2026-06-03T03:26:49.838Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50760"}}
+{"timestamp":"2026-06-03T03:26:49.839Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:49.840Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50760"}}
+{"timestamp":"2026-06-03T03:26:49.842Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50761"}}
+{"timestamp":"2026-06-03T03:26:49.844Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:49.845Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50761"}}
+{"timestamp":"2026-06-03T03:26:49.848Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50762"}}
+{"timestamp":"2026-06-03T03:26:51.866Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50762"}}
+{"timestamp":"2026-06-03T03:26:51.869Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50765"}}
+{"timestamp":"2026-06-03T03:26:51.871Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50765"}}
+{"timestamp":"2026-06-03T03:26:51.873Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50766"}}
+{"timestamp":"2026-06-03T03:26:51.874Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50766"}}
+{"timestamp":"2026-06-03T03:26:51.876Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50767"}}
+{"timestamp":"2026-06-03T03:26:51.899Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:51.901Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50767"}}
+{"timestamp":"2026-06-03T03:26:51.903Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50768"}}
+{"timestamp":"2026-06-03T03:26:51.931Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:51.932Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50768"}}
+{"timestamp":"2026-06-03T03:26:51.934Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50769"}}
+{"timestamp":"2026-06-03T03:26:51.936Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:51.938Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50769"}}
+{"timestamp":"2026-06-03T03:26:51.941Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50770"}}
+{"timestamp":"2026-06-03T03:26:51.961Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:51.963Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50770"}}
+{"timestamp":"2026-06-03T03:26:51.965Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50771"}}
+{"timestamp":"2026-06-03T03:26:51.966Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50771"}}
+{"timestamp":"2026-06-03T03:26:51.969Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50772"}}
+{"timestamp":"2026-06-03T03:26:51.969Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:51.970Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50772"}}
+{"timestamp":"2026-06-03T03:26:51.973Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50773"}}
+{"timestamp":"2026-06-03T03:26:51.975Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50773"}}
+{"timestamp":"2026-06-03T03:26:51.977Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50774"}}
+{"timestamp":"2026-06-03T03:26:51.978Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:51.979Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50774"}}
+{"timestamp":"2026-06-03T03:26:51.981Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50775"}}
+{"timestamp":"2026-06-03T03:26:52.006Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.007Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50775"}}
+{"timestamp":"2026-06-03T03:26:52.010Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50776"}}
+{"timestamp":"2026-06-03T03:26:52.012Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50776"}}
+{"timestamp":"2026-06-03T03:26:52.014Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50777"}}
+{"timestamp":"2026-06-03T03:26:52.041Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50777"}}
+{"timestamp":"2026-06-03T03:26:52.043Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50778"}}
+{"timestamp":"2026-06-03T03:26:52.044Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.046Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50778"}}
+{"timestamp":"2026-06-03T03:26:52.048Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50779"}}
+{"timestamp":"2026-06-03T03:26:52.049Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.050Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50779"}}
+{"timestamp":"2026-06-03T03:26:52.052Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50780"}}
+{"timestamp":"2026-06-03T03:26:52.054Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50780"}}
+{"timestamp":"2026-06-03T03:26:52.056Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50781"}}
+{"timestamp":"2026-06-03T03:26:52.058Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.059Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50781"}}
+{"timestamp":"2026-06-03T03:26:52.061Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50782"}}
+{"timestamp":"2026-06-03T03:26:52.063Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.065Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50782"}}
+{"timestamp":"2026-06-03T03:26:52.067Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50783"}}
+{"timestamp":"2026-06-03T03:26:52.068Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.070Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50783"}}
+{"timestamp":"2026-06-03T03:26:52.072Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50784"}}
+{"timestamp":"2026-06-03T03:26:52.073Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:52.074Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50784"}}
+{"timestamp":"2026-06-03T03:26:52.076Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50785"}}
+{"timestamp":"2026-06-03T03:26:52.077Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50785"}}
+{"timestamp":"2026-06-03T03:26:52.080Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50786"}}
+{"timestamp":"2026-06-03T03:26:52.081Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.082Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50786"}}
+{"timestamp":"2026-06-03T03:26:52.084Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50787"}}
+{"timestamp":"2026-06-03T03:26:52.086Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50787"}}
+{"timestamp":"2026-06-03T03:26:52.088Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50788"}}
+{"timestamp":"2026-06-03T03:26:52.089Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50788"}}
+{"timestamp":"2026-06-03T03:26:52.091Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50789"}}
+{"timestamp":"2026-06-03T03:26:52.115Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.117Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50789"}}
+{"timestamp":"2026-06-03T03:26:52.119Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50790"}}
+{"timestamp":"2026-06-03T03:26:52.120Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.121Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50790"}}
+{"timestamp":"2026-06-03T03:26:52.124Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50791"}}
+{"timestamp":"2026-06-03T03:26:52.125Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:52.126Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50791"}}
+{"timestamp":"2026-06-03T03:26:52.128Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50792"}}
+{"timestamp":"2026-06-03T03:26:52.130Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.132Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50792"}}
+{"timestamp":"2026-06-03T03:26:52.134Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50793"}}
+{"timestamp":"2026-06-03T03:26:52.135Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50793"}}
+{"timestamp":"2026-06-03T03:26:52.139Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52723"}}
+{"timestamp":"2026-06-03T03:26:52.162Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.164Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52723"}}
+{"timestamp":"2026-06-03T03:26:52.166Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52724"}}
+{"timestamp":"2026-06-03T03:26:52.167Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52724"}}
+{"timestamp":"2026-06-03T03:26:52.169Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52725"}}
+{"timestamp":"2026-06-03T03:26:52.192Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.194Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52725"}}
+{"timestamp":"2026-06-03T03:26:52.197Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52726"}}
+{"timestamp":"2026-06-03T03:26:52.199Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.200Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52726"}}
+{"timestamp":"2026-06-03T03:26:52.202Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52727"}}
+{"timestamp":"2026-06-03T03:26:52.225Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52727"}}
+{"timestamp":"2026-06-03T03:26:52.228Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52728"}}
+{"timestamp":"2026-06-03T03:26:52.231Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52728"}}
+{"timestamp":"2026-06-03T03:26:52.234Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52729"}}
+{"timestamp":"2026-06-03T03:26:52.236Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.238Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52729"}}
+{"timestamp":"2026-06-03T03:26:52.240Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52730"}}
+{"timestamp":"2026-06-03T03:26:52.255Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:52.257Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52730"}}
+{"timestamp":"2026-06-03T03:26:52.260Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52731"}}
+{"timestamp":"2026-06-03T03:26:52.263Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.265Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52731"}}
+{"timestamp":"2026-06-03T03:26:52.267Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52732"}}
+{"timestamp":"2026-06-03T03:26:52.268Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52732"}}
+{"timestamp":"2026-06-03T03:26:52.271Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52733"}}
+{"timestamp":"2026-06-03T03:26:52.272Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:52.274Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52733"}}
+{"timestamp":"2026-06-03T03:26:52.276Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52734"}}
+{"timestamp":"2026-06-03T03:26:52.278Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.279Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52734"}}
+{"timestamp":"2026-06-03T03:26:52.282Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52735"}}
+{"timestamp":"2026-06-03T03:26:52.284Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:52.286Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52735"}}
+{"timestamp":"2026-06-03T03:26:52.288Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52736"}}
+{"timestamp":"2026-06-03T03:26:52.290Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.291Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52736"}}
+{"timestamp":"2026-06-03T03:26:52.293Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52737"}}
+{"timestamp":"2026-06-03T03:26:52.295Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52737"}}
+{"timestamp":"2026-06-03T03:26:52.297Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52738"}}
+{"timestamp":"2026-06-03T03:26:52.298Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:52.299Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52738"}}
+{"timestamp":"2026-06-03T03:26:52.301Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52739"}}
+{"timestamp":"2026-06-03T03:26:52.303Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:52.304Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52739"}}
+{"timestamp":"2026-06-03T03:26:52.306Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52740"}}
+{"timestamp":"2026-06-03T03:26:52.317Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:52.319Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52740"}}
+{"timestamp":"2026-06-03T03:26:52.321Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52741"}}
+{"timestamp":"2026-06-03T03:26:52.322Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52741"}}
+{"timestamp":"2026-06-03T03:26:52.324Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:52742"}}
+{"timestamp":"2026-06-03T03:26:54.331Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:52742"}}
+{"timestamp":"2026-06-03T03:26:54.333Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63945"}}
+{"timestamp":"2026-06-03T03:26:54.334Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63945"}}
+{"timestamp":"2026-06-03T03:26:54.336Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63946"}}
+{"timestamp":"2026-06-03T03:26:54.348Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:54.349Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63946"}}
+{"timestamp":"2026-06-03T03:26:54.351Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63947"}}
+{"timestamp":"2026-06-03T03:26:54.353Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:54.354Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63947"}}
+{"timestamp":"2026-06-03T03:26:54.356Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63948"}}
+{"timestamp":"2026-06-03T03:26:54.379Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:54.381Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63948"}}
+{"timestamp":"2026-06-03T03:26:54.383Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63949"}}
+{"timestamp":"2026-06-03T03:26:54.384Z","level":"debug","message":"Set temperature","data":{"newTemp":999999999}}
+{"timestamp":"2026-06-03T03:26:54.385Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63949"}}
+{"timestamp":"2026-06-03T03:26:54.388Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63950"}}
+{"timestamp":"2026-06-03T03:26:54.390Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63950"}}
+{"timestamp":"2026-06-03T03:26:54.392Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63951"}}
+{"timestamp":"2026-06-03T03:26:54.393Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:54.394Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63951"}}
+{"timestamp":"2026-06-03T03:26:54.396Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63952"}}
+{"timestamp":"2026-06-03T03:26:54.397Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:54.398Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63952"}}
+{"timestamp":"2026-06-03T03:26:54.400Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63953"}}
+{"timestamp":"2026-06-03T03:26:54.402Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:54.404Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63953"}}
+{"timestamp":"2026-06-03T03:26:54.406Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63954"}}
+{"timestamp":"2026-06-03T03:26:54.407Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:54.407Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63954"}}
+{"timestamp":"2026-06-03T03:26:54.410Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63955"}}
+{"timestamp":"2026-06-03T03:26:54.412Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:54.413Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63955"}}
+{"timestamp":"2026-06-03T03:26:54.418Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63956"}}
+{"timestamp":"2026-06-03T03:26:54.419Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:54.420Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63956"}}
+{"timestamp":"2026-06-03T03:26:54.423Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63957"}}
+{"timestamp":"2026-06-03T03:26:54.424Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:26:54.427Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63957"}}
+{"timestamp":"2026-06-03T03:26:54.429Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:63958"}}
+{"timestamp":"2026-06-03T03:26:56.436Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:63958"}}
+{"timestamp":"2026-06-03T03:26:56.438Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50826"}}
+{"timestamp":"2026-06-03T03:26:58.449Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50826"}}
+{"timestamp":"2026-06-03T03:26:58.451Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65123"}}
+{"timestamp":"2026-06-03T03:26:58.452Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65123"}}
+{"timestamp":"2026-06-03T03:26:58.454Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65124"}}
+{"timestamp":"2026-06-03T03:26:58.465Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:58.466Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65124"}}
+{"timestamp":"2026-06-03T03:26:58.468Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65125"}}
+{"timestamp":"2026-06-03T03:26:58.469Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65125"}}
+{"timestamp":"2026-06-03T03:26:58.471Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65126"}}
+{"timestamp":"2026-06-03T03:26:58.472Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65126"}}
+{"timestamp":"2026-06-03T03:26:58.473Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65127"}}
+{"timestamp":"2026-06-03T03:26:58.474Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65127"}}
+{"timestamp":"2026-06-03T03:26:58.476Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65128"}}
+{"timestamp":"2026-06-03T03:26:58.477Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65128"}}
+{"timestamp":"2026-06-03T03:26:58.479Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65129"}}
+{"timestamp":"2026-06-03T03:26:58.480Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:26:58.481Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65129"}}
+{"timestamp":"2026-06-03T03:26:58.482Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65130"}}
+{"timestamp":"2026-06-03T03:26:58.483Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:58.484Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65130"}}
+{"timestamp":"2026-06-03T03:26:58.485Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65131"}}
+{"timestamp":"2026-06-03T03:26:58.486Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65131"}}
+{"timestamp":"2026-06-03T03:26:58.488Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65132"}}
+{"timestamp":"2026-06-03T03:26:58.489Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:26:58.489Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65132"}}
+{"timestamp":"2026-06-03T03:26:58.491Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65133"}}
+{"timestamp":"2026-06-03T03:27:00.492Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65133"}}
+{"timestamp":"2026-06-03T03:27:00.495Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65136"}}
+{"timestamp":"2026-06-03T03:27:00.496Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:00.497Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65136"}}
+{"timestamp":"2026-06-03T03:27:00.499Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65137"}}
+{"timestamp":"2026-06-03T03:27:00.500Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:00.501Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65137"}}
+{"timestamp":"2026-06-03T03:27:00.503Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65138"}}
+{"timestamp":"2026-06-03T03:27:00.504Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:00.505Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65138"}}
+{"timestamp":"2026-06-03T03:27:00.507Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65139"}}
+{"timestamp":"2026-06-03T03:27:00.509Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:00.510Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65139"}}
+{"timestamp":"2026-06-03T03:27:00.511Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65140"}}
+{"timestamp":"2026-06-03T03:27:00.525Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.526Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65140"}}
+{"timestamp":"2026-06-03T03:27:00.528Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65141"}}
+{"timestamp":"2026-06-03T03:27:00.540Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.541Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65141"}}
+{"timestamp":"2026-06-03T03:27:00.543Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65142"}}
+{"timestamp":"2026-06-03T03:27:00.556Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65142"}}
+{"timestamp":"2026-06-03T03:27:00.558Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65143"}}
+{"timestamp":"2026-06-03T03:27:00.572Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65143"}}
+{"timestamp":"2026-06-03T03:27:00.575Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65146"}}
+{"timestamp":"2026-06-03T03:27:00.587Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:00.589Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65146"}}
+{"timestamp":"2026-06-03T03:27:00.591Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65147"}}
+{"timestamp":"2026-06-03T03:27:00.617Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65147"}}
+{"timestamp":"2026-06-03T03:27:00.620Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65148"}}
+{"timestamp":"2026-06-03T03:27:00.621Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.622Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65148"}}
+{"timestamp":"2026-06-03T03:27:00.626Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65149"}}
+{"timestamp":"2026-06-03T03:27:00.627Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:00.628Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65149"}}
+{"timestamp":"2026-06-03T03:27:00.631Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65150"}}
+{"timestamp":"2026-06-03T03:27:00.649Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65150"}}
+{"timestamp":"2026-06-03T03:27:00.651Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65151"}}
+{"timestamp":"2026-06-03T03:27:00.653Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.654Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65151"}}
+{"timestamp":"2026-06-03T03:27:00.656Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65152"}}
+{"timestamp":"2026-06-03T03:27:00.657Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:00.658Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65152"}}
+{"timestamp":"2026-06-03T03:27:00.660Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65153"}}
+{"timestamp":"2026-06-03T03:27:00.661Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.662Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65153"}}
+{"timestamp":"2026-06-03T03:27:00.665Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65154"}}
+{"timestamp":"2026-06-03T03:27:00.666Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65154"}}
+{"timestamp":"2026-06-03T03:27:00.668Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65155"}}
+{"timestamp":"2026-06-03T03:27:00.670Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65155"}}
+{"timestamp":"2026-06-03T03:27:00.672Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65156"}}
+{"timestamp":"2026-06-03T03:27:00.674Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65156"}}
+{"timestamp":"2026-06-03T03:27:00.676Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65157"}}
+{"timestamp":"2026-06-03T03:27:00.677Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.678Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65157"}}
+{"timestamp":"2026-06-03T03:27:00.681Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65158"}}
+{"timestamp":"2026-06-03T03:27:00.682Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:00.683Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65158"}}
+{"timestamp":"2026-06-03T03:27:00.685Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65159"}}
+{"timestamp":"2026-06-03T03:27:00.686Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:00.688Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65159"}}
+{"timestamp":"2026-06-03T03:27:00.690Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65160"}}
+{"timestamp":"2026-06-03T03:27:00.713Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:00.714Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65160"}}
+{"timestamp":"2026-06-03T03:27:00.715Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:65161"}}
+{"timestamp":"2026-06-03T03:27:02.718Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:65161"}}
+{"timestamp":"2026-06-03T03:27:02.720Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60264"}}
+{"timestamp":"2026-06-03T03:27:02.721Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:02.722Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60264"}}
+{"timestamp":"2026-06-03T03:27:02.724Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60265"}}
+{"timestamp":"2026-06-03T03:27:04.738Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60265"}}
+{"timestamp":"2026-06-03T03:27:04.740Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50705"}}
+{"timestamp":"2026-06-03T03:27:04.741Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50705"}}
+{"timestamp":"2026-06-03T03:27:04.743Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50706"}}
+{"timestamp":"2026-06-03T03:27:04.745Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:04.746Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50706"}}
+{"timestamp":"2026-06-03T03:27:04.748Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50707"}}
+{"timestamp":"2026-06-03T03:27:04.749Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:04.750Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50707"}}
+{"timestamp":"2026-06-03T03:27:04.754Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50708"}}
+{"timestamp":"2026-06-03T03:27:04.755Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:04.755Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50708"}}
+{"timestamp":"2026-06-03T03:27:04.757Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50709"}}
+{"timestamp":"2026-06-03T03:27:04.758Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50709"}}
+{"timestamp":"2026-06-03T03:27:04.761Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50710"}}
+{"timestamp":"2026-06-03T03:27:04.763Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50710"}}
+{"timestamp":"2026-06-03T03:27:04.765Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50711"}}
+{"timestamp":"2026-06-03T03:27:04.766Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50711"}}
+{"timestamp":"2026-06-03T03:27:04.769Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50712"}}
+{"timestamp":"2026-06-03T03:27:04.770Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:04.771Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50712"}}
+{"timestamp":"2026-06-03T03:27:04.773Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50713"}}
+{"timestamp":"2026-06-03T03:27:04.775Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50713"}}
+{"timestamp":"2026-06-03T03:27:04.777Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50714"}}
+{"timestamp":"2026-06-03T03:27:04.799Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:04.800Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50714"}}
+{"timestamp":"2026-06-03T03:27:04.802Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50715"}}
+{"timestamp":"2026-06-03T03:27:04.803Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50715"}}
+{"timestamp":"2026-06-03T03:27:04.805Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50716"}}
+{"timestamp":"2026-06-03T03:27:04.806Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:04.807Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50716"}}
+{"timestamp":"2026-06-03T03:27:04.809Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50717"}}
+{"timestamp":"2026-06-03T03:27:04.810Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:04.812Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50717"}}
+{"timestamp":"2026-06-03T03:27:04.816Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50718"}}
+{"timestamp":"2026-06-03T03:27:04.818Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50718"}}
+{"timestamp":"2026-06-03T03:27:04.820Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50719"}}
+{"timestamp":"2026-06-03T03:27:04.821Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:04.821Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50719"}}
+{"timestamp":"2026-06-03T03:27:04.824Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50720"}}
+{"timestamp":"2026-06-03T03:27:04.825Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50720"}}
+{"timestamp":"2026-06-03T03:27:04.827Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50721"}}
+{"timestamp":"2026-06-03T03:27:04.831Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50721"}}
+{"timestamp":"2026-06-03T03:27:04.833Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50722"}}
+{"timestamp":"2026-06-03T03:27:04.834Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:04.834Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50722"}}
+{"timestamp":"2026-06-03T03:27:04.837Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50723"}}
+{"timestamp":"2026-06-03T03:27:04.838Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50723"}}
+{"timestamp":"2026-06-03T03:27:04.839Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50724"}}
+{"timestamp":"2026-06-03T03:27:04.840Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:04.840Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50724"}}
+{"timestamp":"2026-06-03T03:27:04.842Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50725"}}
+{"timestamp":"2026-06-03T03:27:04.843Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:04.844Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50725"}}
+{"timestamp":"2026-06-03T03:27:04.847Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:50726"}}
+{"timestamp":"2026-06-03T03:27:06.854Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:50726"}}
+{"timestamp":"2026-06-03T03:27:06.856Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60090"}}
+{"timestamp":"2026-06-03T03:27:06.856Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:06.857Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60090"}}
+{"timestamp":"2026-06-03T03:27:06.860Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60091"}}
+{"timestamp":"2026-06-03T03:27:06.862Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:06.863Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60091"}}
+{"timestamp":"2026-06-03T03:27:06.865Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60092"}}
+{"timestamp":"2026-06-03T03:27:06.866Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:06.867Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60092"}}
+{"timestamp":"2026-06-03T03:27:06.869Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60093"}}
+{"timestamp":"2026-06-03T03:27:06.870Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60093"}}
+{"timestamp":"2026-06-03T03:27:06.872Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60094"}}
+{"timestamp":"2026-06-03T03:27:06.874Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60094"}}
+{"timestamp":"2026-06-03T03:27:06.875Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60095"}}
+{"timestamp":"2026-06-03T03:27:06.877Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60095"}}
+{"timestamp":"2026-06-03T03:27:06.879Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60096"}}
+{"timestamp":"2026-06-03T03:27:06.880Z","level":"debug","message":"Set temperature","data":{"newTemp":-999999999}}
+{"timestamp":"2026-06-03T03:27:06.881Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60096"}}
+{"timestamp":"2026-06-03T03:27:06.883Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60097"}}
+{"timestamp":"2026-06-03T03:27:06.900Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:06.902Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60097"}}
+{"timestamp":"2026-06-03T03:27:06.903Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60098"}}
+{"timestamp":"2026-06-03T03:27:06.904Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60098"}}
+{"timestamp":"2026-06-03T03:27:06.906Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60099"}}
+{"timestamp":"2026-06-03T03:27:06.907Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:06.908Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60099"}}
+{"timestamp":"2026-06-03T03:27:06.911Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60100"}}
+{"timestamp":"2026-06-03T03:27:06.913Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60100"}}
+{"timestamp":"2026-06-03T03:27:06.915Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60102"}}
+{"timestamp":"2026-06-03T03:27:06.917Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60102"}}
+{"timestamp":"2026-06-03T03:27:06.920Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60103"}}
+{"timestamp":"2026-06-03T03:27:06.935Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60103"}}
+{"timestamp":"2026-06-03T03:27:06.937Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60104"}}
+{"timestamp":"2026-06-03T03:27:06.938Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:06.939Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60104"}}
+{"timestamp":"2026-06-03T03:27:06.941Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60105"}}
+{"timestamp":"2026-06-03T03:27:06.963Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:06.964Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60105"}}
+{"timestamp":"2026-06-03T03:27:06.966Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60107"}}
+{"timestamp":"2026-06-03T03:27:06.980Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:06.981Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60107"}}
+{"timestamp":"2026-06-03T03:27:06.983Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60108"}}
+{"timestamp":"2026-06-03T03:27:07.009Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60108"}}
+{"timestamp":"2026-06-03T03:27:07.012Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60109"}}
+{"timestamp":"2026-06-03T03:27:07.014Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60109"}}
+{"timestamp":"2026-06-03T03:27:07.015Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60110"}}
+{"timestamp":"2026-06-03T03:27:07.017Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60110"}}
+{"timestamp":"2026-06-03T03:27:07.019Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60111"}}
+{"timestamp":"2026-06-03T03:27:07.021Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:07.022Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60111"}}
+{"timestamp":"2026-06-03T03:27:07.024Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60112"}}
+{"timestamp":"2026-06-03T03:27:07.026Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:27:07.027Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60112"}}
+{"timestamp":"2026-06-03T03:27:07.029Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60113"}}
+{"timestamp":"2026-06-03T03:27:07.031Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60113"}}
+{"timestamp":"2026-06-03T03:27:07.036Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60114"}}
+{"timestamp":"2026-06-03T03:27:07.037Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60114"}}
+{"timestamp":"2026-06-03T03:27:07.040Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60115"}}
+{"timestamp":"2026-06-03T03:27:07.042Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60115"}}
+{"timestamp":"2026-06-03T03:27:07.045Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60116"}}
+{"timestamp":"2026-06-03T03:27:07.046Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:07.048Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60116"}}
+{"timestamp":"2026-06-03T03:27:07.050Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60117"}}
+{"timestamp":"2026-06-03T03:27:07.052Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60117"}}
+{"timestamp":"2026-06-03T03:27:07.054Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60118"}}
+{"timestamp":"2026-06-03T03:27:07.057Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60118"}}
+{"timestamp":"2026-06-03T03:27:07.059Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60119"}}
+{"timestamp":"2026-06-03T03:27:07.072Z","level":"debug","message":"Set temperature","data":{"newTemp":100}}
+{"timestamp":"2026-06-03T03:27:07.073Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60119"}}
+{"timestamp":"2026-06-03T03:27:07.075Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:60120"}}
+{"timestamp":"2026-06-03T03:27:07.076Z","level":"debug","message":"Set temperature","data":{"newTemp":0}}
+{"timestamp":"2026-06-03T03:27:07.078Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:60120"}}
+{"timestamp":"2026-06-03T03:28:17.825Z","level":"error","message":"Failed to get all requests","data":{"error":"Expected ',' or '}' after property value in JSON at position 21 (line 1 column 22)"}}
+{"timestamp":"2026-06-03T03:28:17.834Z","level":"error","message":"Failed to get request by id","data":{"error":"no such column: NaN","id":"batch"}}
+{"timestamp":"2026-06-03T03:30:12.866Z","level":"error","message":"Failed to get all requests","data":{"error":"Expected ',' or '}' after property value in JSON at position 21 (line 1 column 22)"}}
+{"timestamp":"2026-06-03T03:30:12.875Z","level":"error","message":"Failed to get request by id","data":{"error":"no such column: NaN","id":"batch"}}

@@ -1,0 +1,21 @@
+{"timestamp":"2026-06-03T03:33:04.283Z","level":"info","message":"Database loaded from file","data":null}
+{"timestamp":"2026-06-03T03:33:04.302Z","level":"info","message":"Database initialized with enhanced schema and performance optimizations","data":null}
+{"timestamp":"2026-06-03T03:33:04.386Z","level":"info","message":"Database ready","data":null}
+{"timestamp":"2026-06-03T03:33:04.613Z","level":"info","message":"Worker pool initialized with 7 workers","data":null}
+{"timestamp":"2026-06-03T03:33:04.615Z","level":"info","message":"WebSocket server listening on port 3002","data":null}
+{"timestamp":"2026-06-03T03:33:04.615Z","level":"info","message":"Worker pool initialized with 7 workers","data":null}
+{"timestamp":"2026-06-03T03:33:04.616Z","level":"info","message":"System ready","data":null}
+{"timestamp":"2026-06-03T03:33:04.617Z","level":"info","message":"RPC server listening on port 9000","data":null}
+{"timestamp":"2026-06-03T03:33:04.617Z","level":"info","message":"HTTP API server listening on port 3001","data":null}
+{"timestamp":"2026-06-03T03:33:23.119Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62403"}}
+{"timestamp":"2026-06-03T03:33:23.123Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62403"}}
+{"timestamp":"2026-06-03T03:33:23.224Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62404"}}
+{"timestamp":"2026-06-03T03:33:23.226Z","level":"debug","message":"Set temperature","data":{"newTemp":30}}
+{"timestamp":"2026-06-03T03:33:23.229Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62404"}}
+{"timestamp":"2026-06-03T03:33:23.328Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62405"}}
+{"timestamp":"2026-06-03T03:33:23.330Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62405"}}
+{"timestamp":"2026-06-03T03:33:23.427Z","level":"info","message":"New RPC connection","data":{"client":"::ffff:127.0.0.1:62406"}}
+{"timestamp":"2026-06-03T03:33:23.429Z","level":"debug","message":"Set temperature","data":{"newTemp":25}}
+{"timestamp":"2026-06-03T03:33:23.432Z","level":"info","message":"RPC connection closed","data":{"client":"::ffff:127.0.0.1:62406"}}
+{"timestamp":"2026-06-03T03:33:37.337Z","level":"error","message":"Failed to get all requests","data":{"error":"Expected ',' or '}' after property value in JSON at position 21 (line 1 column 22)"}}
+{"timestamp":"2026-06-03T03:33:37.378Z","level":"error","message":"Failed to get request by id","data":{"error":"no such column: NaN","id":"batch"}}
